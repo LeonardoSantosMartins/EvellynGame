@@ -1,4 +1,4 @@
-const CACHE='evellyn-app-v0.22';
+const CACHE='evellyn-app-v0.23';
 const HOME=new URL('./',self.location.href).href;
 const FILES=['./','./manifest.webmanifest','./icons/icon-192.png','./icons/icon-512.png'];
 self.addEventListener('install',event=>{event.waitUntil(caches.open(CACHE).then(cache=>cache.addAll(FILES)).then(()=>self.skipWaiting()));});
