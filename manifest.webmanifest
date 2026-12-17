@@ -1,0 +1,27 @@
+{
+  "id": "./",
+  "name": "EvellynGame — Minha casinha",
+  "short_name": "EvellynGame",
+  "description": "Decore sua casa e visite amigos.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f6e7df",
+  "theme_color": "#e9acc8",
+  "lang": "pt-BR",
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
