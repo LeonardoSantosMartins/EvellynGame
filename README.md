@@ -2,6 +2,8 @@
 
 Crie um personagem, decore a casa e explore a vila. No primeiro dia, abra o **Diário**, mude o visual, abrace o ursinho e pegue cinco estrelas em **Brincar**. Volte ao diário para receber 60 moedas e 25 XP.
 
+![Criação de personagem na entrada da vila](docs/vila.jpg)
+
 ## Como jogar
 
 - Use as setas, WASD ou toque no chão para andar. Clique em um objeto ou pressione **E** perto dele. Use **Esc** ou **Parar** para cancelar.
@@ -10,6 +12,8 @@ Crie um personagem, decore a casa e explore a vila. No primeiro dia, abra o **Di
 - Na cozinha, toque no fogão e adicione os ingredientes da receita. Compre mais no mercado. Toque nas barras de necessidades para abrir o perfil.
 - Pelo **Mapa**, aceite pedidos na cafeteria, na floricultura ou no depósito. Na loja de pets, adote um slime e toque nele para fazer carinho.
 - A música começa após a primeira interação. A nota musical liga ou pausa a trilha. Em **Menu → Opções**, ajuste música e efeitos separadamente. O relógio alterna os períodos do dia.
+
+![Quarto com a personagem, os móveis e os controles do jogo](docs/quarto.jpg)
 
 ## Executar o jogo
 
