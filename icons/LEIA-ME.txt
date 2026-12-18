@@ -1,0 +1,21 @@
+EVELLYNGAME — PACOTE DE ARTES / DIREÇÃO VISUAL
+
+COMO ENVIAR PARA O GITHUB
+1. Extraia o ZIP.
+2. Abra o repositório LeonardoSantosMartins/EvellynGame.
+3. Na raiz do repositório (ao lado de index.html), envie a pasta assets inteira, preservando suas subpastas. Se já houver uma pasta assets, mescle as pastas sem apagar arquivos existentes.
+4. Envie também manifest.json, se desejar usar o catálogo de caminhos.
+5. Confirme o commit. Não substitua index.html, sw.js, manifest.webmanifest nem outros arquivos do jogo por este pacote.
+
+CONTEÚDO
+- assets/references: as 8 folhas de arte originais completas e recortes de referência de ambientes.
+- assets/characters: vistas, expressões, referências de aparência, roupas, acessórios e conjuntos.
+- assets/furniture: móveis e decoração.
+- assets/world: construções e elementos urbanos.
+- assets/items, assets/work, assets/pets: alimentos, objetos, material de trabalho e slimes.
+- assets/ui: ícones e marcadores do mapa.
+- manifest.json: caminhos, dimensões e classificação dos recortes.
+- preview.jpg: prévia dos recortes com fundo neutro para revisão.
+
+IMPORTANTE
+As 8 folhas são os PNGs originais. Os recortes individuais foram extraídos das próprias folhas (não são desenhos vetoriais independentes). 231 recortes têm transparência extraída automaticamente; 33 são recortes de referência com fundo. Alguns podem conter marcas decorativas, pequenas sobras de elementos vizinhos, contornos recortados ou áreas transparentes que precisam de ajuste. As imagens dos personagens são referências completas e não constituem um rig modular; as peças de roupa não estão necessariamente alinhadas à anatomia e às animações do jogo. Os assets não estão integrados ao código e o jogo não muda apenas com o upload. A integração deve preservar os índices de aparência, saves, preços, títulos, interações e multiplayer existentes. Não há alterações de código neste pacote.
