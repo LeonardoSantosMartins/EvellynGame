@@ -2,7 +2,7 @@
   "id": "./",
   "name": "EvellynGame — Minha casinha",
   "short_name": "EvellynGame",
-  "description": "Decore sua casa e visite amigos.",
+  "description": "Crie seu personagem, decore sua casa e explore a vila com seus amigos.",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
