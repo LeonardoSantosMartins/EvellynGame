@@ -11,199 +11,1792 @@
     "clothing",
     "accessories"
   ],
-  "notes": "Organized from uploaded PNGs. Some flattened filenames collided; missing images use existing SVG fallback. Original files retained for compatibility. Crops remain preliminary.",
+  "notes": "Game sprites compiled from the original sheets by tools/sprites.cjs. Room and location mockups are for reference only.",
   "assets": [
     {
       "path": "assets/furniture/bed.png",
       "source": "assets/references/furniture_sheet.png",
-      "width": 170,
-      "height": 134,
-      "type": "extracted_sprite",
-      "review_required": true
+      "width": 174,
+      "height": 127,
+      "type": "extracted_sprite"
     },
     {
       "path": "assets/furniture/sofa.png",
       "source": "assets/references/furniture_sheet.png",
-      "width": 202,
-      "height": 110,
-      "type": "extracted_sprite",
-      "review_required": true
+      "width": 191,
+      "height": 97,
+      "type": "extracted_sprite"
     },
     {
       "path": "assets/furniture/bench.png",
       "source": "assets/references/furniture_sheet.png",
-      "width": 122,
-      "height": 73,
-      "type": "extracted_sprite",
-      "review_required": true
+      "width": 114,
+      "height": 65,
+      "type": "extracted_sprite"
     },
     {
       "path": "assets/furniture/chair.png",
       "source": "assets/references/furniture_sheet.png",
-      "width": 80,
-      "height": 108,
-      "type": "extracted_sprite",
-      "review_required": true
+      "width": 74,
+      "height": 100,
+      "type": "extracted_sprite"
     },
     {
       "path": "assets/furniture/gamerChair.png",
       "source": "assets/references/furniture_sheet.png",
-      "width": 108,
-      "height": 138,
-      "type": "extracted_sprite",
-      "review_required": true
+      "width": 101,
+      "height": 130,
+      "type": "extracted_sprite"
     },
     {
       "path": "assets/furniture/table.png",
       "source": "assets/references/furniture_sheet.png",
-      "width": 132,
-      "height": 95,
-      "type": "extracted_sprite",
-      "review_required": true
+      "width": 124,
+      "height": 87,
+      "type": "extracted_sprite"
     },
     {
       "path": "assets/furniture/counter.png",
       "source": "assets/references/furniture_sheet.png",
-      "width": 179,
-      "height": 89,
-      "type": "extracted_sprite",
-      "review_required": true
+      "width": 173,
+      "height": 81,
+      "type": "extracted_sprite"
     },
     {
       "path": "assets/furniture/sink.png",
       "source": "assets/references/furniture_sheet.png",
-      "width": 118,
-      "height": 138,
-      "type": "extracted_sprite",
-      "review_required": true
+      "width": 110,
+      "height": 122,
+      "type": "extracted_sprite"
     },
     {
       "path": "assets/furniture/shelf.png",
       "source": "assets/references/furniture_sheet.png",
-      "width": 166,
-      "height": 116,
-      "type": "extracted_sprite",
-      "review_required": true
+      "width": 158,
+      "height": 108,
+      "type": "extracted_sprite"
     },
     {
       "path": "assets/furniture/wardrobe.png",
       "source": "assets/references/furniture_sheet.png",
-      "width": 141,
-      "height": 156,
-      "type": "extracted_sprite",
-      "review_required": true
+      "width": 129,
+      "height": 145,
+      "type": "extracted_sprite"
     },
     {
       "path": "assets/furniture/fridge.png",
       "source": "assets/references/furniture_sheet.png",
-      "width": 108,
-      "height": 152,
-      "type": "extracted_sprite",
-      "review_required": true
+      "width": 100,
+      "height": 144,
+      "type": "extracted_sprite"
     },
     {
       "path": "assets/furniture/stove.png",
       "source": "assets/references/furniture_sheet.png",
-      "width": 124,
-      "height": 111,
-      "type": "extracted_sprite",
-      "review_required": true
+      "width": 116,
+      "height": 103,
+      "type": "extracted_sprite"
     },
     {
       "path": "assets/furniture/lamp.png",
       "source": "assets/references/furniture_sheet.png",
-      "width": 99,
-      "height": 116,
-      "type": "extracted_sprite",
-      "review_required": true
+      "width": 87,
+      "height": 106,
+      "type": "extracted_sprite"
     },
     {
       "path": "assets/furniture/mirror.png",
       "source": "assets/references/furniture_sheet.png",
-      "width": 107,
-      "height": 132,
-      "type": "extracted_sprite",
-      "review_required": true
+      "width": 99,
+      "height": 124,
+      "type": "extracted_sprite"
     },
     {
       "path": "assets/furniture/picture.png",
       "source": "assets/references/furniture_sheet.png",
-      "width": 120,
-      "height": 119,
-      "type": "extracted_sprite",
-      "review_required": true
+      "width": 112,
+      "height": 111,
+      "type": "extracted_sprite"
     },
     {
       "path": "assets/furniture/rug.png",
       "source": "assets/references/furniture_sheet.png",
-      "width": 159,
-      "height": 82,
-      "type": "extracted_sprite",
-      "review_required": true
+      "width": 151,
+      "height": 74,
+      "type": "extracted_sprite"
     },
     {
       "path": "assets/furniture/teddy.png",
       "source": "assets/references/furniture_sheet.png",
-      "width": 91,
-      "height": 109,
-      "type": "extracted_sprite",
-      "review_required": true
+      "width": 81,
+      "height": 97,
+      "type": "extracted_sprite"
     },
     {
       "path": "assets/furniture/book.png",
       "source": "assets/references/furniture_sheet.png",
-      "width": 85,
-      "height": 87,
-      "type": "extracted_sprite",
-      "review_required": true
+      "width": 77,
+      "height": 79,
+      "type": "extracted_sprite"
     },
     {
       "path": "assets/furniture/toybox.png",
       "source": "assets/references/furniture_sheet.png",
-      "width": 112,
-      "height": 107,
-      "type": "extracted_sprite",
-      "review_required": true
+      "width": 104,
+      "height": 99,
+      "type": "extracted_sprite"
     },
     {
       "path": "assets/furniture/plant.png",
       "source": "assets/references/furniture_sheet.png",
-      "width": 96,
-      "height": 117,
-      "type": "extracted_sprite",
-      "review_required": true
+      "width": 88,
+      "height": 109,
+      "type": "extracted_sprite"
     },
     {
       "path": "assets/furniture/tree.png",
       "source": "assets/references/furniture_sheet.png",
-      "width": 121,
-      "height": 132,
-      "type": "extracted_sprite",
-      "review_required": true
+      "width": 109,
+      "height": 121,
+      "type": "extracted_sprite"
     },
     {
       "path": "assets/furniture/swing.png",
       "source": "assets/references/furniture_sheet.png",
-      "width": 133,
-      "height": 116,
-      "type": "extracted_sprite",
-      "review_required": true
+      "width": 125,
+      "height": 107,
+      "type": "extracted_sprite"
     },
     {
       "path": "assets/furniture/curtain.png",
       "source": "assets/references/furniture_sheet.png",
-      "width": 134,
-      "height": 117,
-      "type": "extracted_sprite",
-      "review_required": true
+      "width": 125,
+      "height": 110,
+      "type": "extracted_sprite"
     },
     {
       "path": "assets/furniture/window.png",
       "source": "assets/references/furniture_sheet.png",
-      "width": 125,
+      "width": 117,
+      "height": 99,
+      "type": "extracted_sprite"
+    },
+    {
+      "path": "assets/world/buildings/home.png",
+      "source": "assets/references/world_sheet.png",
+      "width": 192,
+      "height": 127,
+      "type": "extracted_sprite"
+    },
+    {
+      "path": "assets/world/buildings/beach.png",
+      "source": "assets/references/world_sheet.png",
+      "width": 176,
+      "height": 135,
+      "type": "extracted_sprite"
+    },
+    {
+      "path": "assets/world/buildings/farm.png",
+      "source": "assets/references/world_sheet.png",
+      "width": 192,
+      "height": 139,
+      "type": "extracted_sprite"
+    },
+    {
+      "path": "assets/world/buildings/country.png",
+      "source": "assets/references/world_sheet.png",
+      "width": 198,
+      "height": 138,
+      "type": "extracted_sprite"
+    },
+    {
+      "path": "assets/world/buildings/apartment.png",
+      "source": "assets/references/world_sheet.png",
+      "width": 199,
+      "height": 141,
+      "type": "extracted_sprite"
+    },
+    {
+      "path": "assets/world/buildings/party.png",
+      "source": "assets/references/world_sheet.png",
+      "width": 188,
+      "height": 125,
+      "type": "extracted_sprite"
+    },
+    {
+      "path": "assets/world/buildings/cafeWork.png",
+      "source": "assets/references/world_sheet.png",
+      "width": 164,
+      "height": 142,
+      "type": "extracted_sprite"
+    },
+    {
+      "path": "assets/world/buildings/flowerWork.png",
+      "source": "assets/references/world_sheet.png",
+      "width": 158,
+      "height": 142,
+      "type": "extracted_sprite"
+    },
+    {
+      "path": "assets/world/buildings/produce.png",
+      "source": "assets/references/world_sheet.png",
+      "width": 152,
+      "height": 136,
+      "type": "extracted_sprite"
+    },
+    {
+      "path": "assets/world/buildings/furnitureShop.png",
+      "source": "assets/references/world_sheet.png",
+      "width": 162,
+      "height": 141,
+      "type": "extracted_sprite"
+    },
+    {
+      "path": "assets/world/buildings/clothesShop.png",
+      "source": "assets/references/world_sheet.png",
+      "width": 171,
+      "height": 138,
+      "type": "extracted_sprite"
+    },
+    {
+      "path": "assets/world/buildings/petShop.png",
+      "source": "assets/references/world_sheet.png",
+      "width": 164,
+      "height": 139,
+      "type": "extracted_sprite"
+    },
+    {
+      "path": "assets/world/buildings/marketWork.png",
+      "source": "assets/references/world_sheet.png",
+      "width": 173,
+      "height": 135,
+      "type": "extracted_sprite"
+    },
+    {
+      "path": "assets/world/props/tree_round.png",
+      "source": "assets/references/world_sheet.png",
+      "width": 78,
+      "height": 84,
+      "type": "extracted_sprite"
+    },
+    {
+      "path": "assets/world/props/tree_pink.png",
+      "source": "assets/references/world_sheet.png",
+      "width": 85,
+      "height": 86,
+      "type": "extracted_sprite"
+    },
+    {
+      "path": "assets/world/props/tree_tall.png",
+      "source": "assets/references/world_sheet.png",
+      "width": 55,
+      "height": 88,
+      "type": "extracted_sprite"
+    },
+    {
+      "path": "assets/world/props/palm.png",
+      "source": "assets/references/world_sheet.png",
+      "width": 73,
+      "height": 86,
+      "type": "extracted_sprite"
+    },
+    {
+      "path": "assets/world/props/apple_tree.png",
+      "source": "assets/references/world_sheet.png",
+      "width": 74,
+      "height": 85,
+      "type": "extracted_sprite"
+    },
+    {
+      "path": "assets/world/props/bush_small.png",
+      "source": "assets/references/world_sheet.png",
+      "width": 56,
+      "height": 32,
+      "type": "extracted_sprite"
+    },
+    {
+      "path": "assets/world/props/bush_flower.png",
+      "source": "assets/references/world_sheet.png",
+      "width": 59,
+      "height": 34,
+      "type": "extracted_sprite"
+    },
+    {
+      "path": "assets/world/props/bush_tall.png",
+      "source": "assets/references/world_sheet.png",
+      "width": 60,
+      "height": 39,
+      "type": "extracted_sprite"
+    },
+    {
+      "path": "assets/world/props/flower_patch.png",
+      "source": "assets/references/world_sheet.png",
+      "width": 56,
+      "height": 33,
+      "type": "extracted_sprite"
+    },
+    {
+      "path": "assets/world/props/hedge.png",
+      "source": "assets/references/world_sheet.png",
+      "width": 54,
+      "height": 29,
+      "type": "extracted_sprite"
+    },
+    {
+      "path": "assets/world/props/rock.png",
+      "source": "assets/references/world_sheet.png",
+      "width": 47,
+      "height": 27,
+      "type": "extracted_sprite"
+    },
+    {
+      "path": "assets/world/props/street_lamp.png",
+      "source": "assets/references/world_sheet.png",
+      "width": 29,
+      "height": 76,
+      "type": "extracted_sprite"
+    },
+    {
+      "path": "assets/world/props/banner.png",
+      "source": "assets/references/world_sheet.png",
+      "width": 47,
+      "height": 70,
+      "type": "extracted_sprite"
+    },
+    {
+      "path": "assets/world/props/signpost.png",
+      "source": "assets/references/world_sheet.png",
+      "width": 59,
+      "height": 67,
+      "type": "extracted_sprite"
+    },
+    {
+      "path": "assets/world/props/notice_board.png",
+      "source": "assets/references/world_sheet.png",
+      "width": 66,
+      "height": 60,
+      "type": "extracted_sprite"
+    },
+    {
+      "path": "assets/world/props/trash_bin.png",
+      "source": "assets/references/world_sheet.png",
+      "width": 37,
+      "height": 49,
+      "type": "extracted_sprite"
+    },
+    {
+      "path": "assets/world/props/mailbox.png",
+      "source": "assets/references/world_sheet.png",
+      "width": 38,
+      "height": 52,
+      "type": "extracted_sprite"
+    },
+    {
+      "path": "assets/world/props/bench.png",
+      "source": "assets/references/world_sheet.png",
+      "width": 72,
+      "height": 44,
+      "type": "extracted_sprite"
+    },
+    {
+      "path": "assets/world/props/planter_box.png",
+      "source": "assets/references/world_sheet.png",
+      "width": 59,
+      "height": 48,
+      "type": "extracted_sprite"
+    },
+    {
+      "path": "assets/world/props/planter_pot.png",
+      "source": "assets/references/world_sheet.png",
+      "width": 47,
+      "height": 51,
+      "type": "extracted_sprite"
+    },
+    {
+      "path": "assets/world/props/fence.png",
+      "source": "assets/references/world_sheet.png",
+      "width": 62,
+      "height": 38,
+      "type": "extracted_sprite"
+    },
+    {
+      "path": "assets/world/props/hedge_fence.png",
+      "source": "assets/references/world_sheet.png",
+      "width": 59,
+      "height": 41,
+      "type": "extracted_sprite"
+    },
+    {
+      "path": "assets/world/props/bicycle.png",
+      "source": "assets/references/world_sheet.png",
+      "width": 67,
+      "height": 46,
+      "type": "extracted_sprite"
+    },
+    {
+      "path": "assets/world/props/cloud_small.png",
+      "source": "assets/references/world_sheet.png",
+      "width": 72,
+      "height": 36,
+      "type": "extracted_sprite"
+    },
+    {
+      "path": "assets/world/props/cloud_large.png",
+      "source": "assets/references/world_sheet.png",
+      "width": 110,
+      "height": 48,
+      "type": "extracted_sprite"
+    },
+    {
+      "path": "assets/world/props/sun.png",
+      "source": "assets/references/world_sheet.png",
+      "width": 51,
+      "height": 48,
+      "type": "extracted_sprite"
+    },
+    {
+      "path": "assets/world/props/shrub.png",
+      "source": "assets/references/world_sheet.png",
+      "width": 87,
+      "height": 45,
+      "type": "extracted_sprite"
+    },
+    {
+      "path": "assets/world/props/flowers.png",
+      "source": "assets/references/world_sheet.png",
+      "width": 82,
+      "height": 46,
+      "type": "extracted_sprite"
+    },
+    {
+      "path": "assets/world/props/grass.png",
+      "source": "assets/references/world_sheet.png",
+      "width": 59,
+      "height": 35,
+      "type": "extracted_sprite"
+    },
+    {
+      "path": "assets/world/props/sign_board.png",
+      "source": "assets/references/world_sheet.png",
+      "width": 68,
+      "height": 58,
+      "type": "extracted_sprite"
+    },
+    {
+      "path": "assets/items/coffee_beans.png",
+      "source": "assets/references/items_sheet.png",
+      "width": 105,
+      "height": 67,
+      "type": "extracted_sprite"
+    },
+    {
+      "path": "assets/items/milk.png",
+      "source": "assets/references/items_sheet.png",
+      "width": 81,
+      "height": 90,
+      "type": "extracted_sprite"
+    },
+    {
+      "path": "assets/items/chocolate.png",
+      "source": "assets/references/items_sheet.png",
+      "width": 94,
+      "height": 81,
+      "type": "extracted_sprite"
+    },
+    {
+      "path": "assets/items/flour.png",
+      "source": "assets/references/items_sheet.png",
+      "width": 101,
+      "height": 91,
+      "type": "extracted_sprite"
+    },
+    {
+      "path": "assets/items/egg.png",
+      "source": "assets/references/items_sheet.png",
+      "width": 111,
+      "height": 74,
+      "type": "extracted_sprite"
+    },
+    {
+      "path": "assets/items/butter.png",
+      "source": "assets/references/items_sheet.png",
+      "width": 109,
+      "height": 74,
+      "type": "extracted_sprite"
+    },
+    {
+      "path": "assets/items/bread.png",
+      "source": "assets/references/items_sheet.png",
+      "width": 110,
+      "height": 89,
+      "type": "extracted_sprite"
+    },
+    {
+      "path": "assets/items/rice.png",
+      "source": "assets/references/items_sheet.png",
+      "width": 95,
+      "height": 83,
+      "type": "extracted_sprite"
+    },
+    {
+      "path": "assets/items/beans.png",
+      "source": "assets/references/items_sheet.png",
+      "width": 105,
+      "height": 92,
+      "type": "extracted_sprite"
+    },
+    {
+      "path": "assets/items/fish.png",
+      "source": "assets/references/items_sheet.png",
+      "width": 133,
+      "height": 74,
+      "type": "extracted_sprite"
+    },
+    {
+      "path": "assets/items/beef.png",
+      "source": "assets/references/items_sheet.png",
+      "width": 113,
+      "height": 75,
+      "type": "extracted_sprite"
+    },
+    {
+      "path": "assets/items/chicken.png",
+      "source": "assets/references/items_sheet.png",
+      "width": 119,
+      "height": 80,
+      "type": "extracted_sprite"
+    },
+    {
+      "path": "assets/items/carrot.png",
+      "source": "assets/references/items_sheet.png",
+      "width": 96,
+      "height": 85,
+      "type": "extracted_sprite"
+    },
+    {
+      "path": "assets/items/tomato.png",
+      "source": "assets/references/items_sheet.png",
+      "width": 95,
+      "height": 79,
+      "type": "extracted_sprite"
+    },
+    {
+      "path": "assets/items/lettuce.png",
+      "source": "assets/references/items_sheet.png",
+      "width": 118,
+      "height": 86,
+      "type": "extracted_sprite"
+    },
+    {
+      "path": "assets/items/cheese.png",
+      "source": "assets/references/items_sheet.png",
+      "width": 99,
+      "height": 80,
+      "type": "extracted_sprite"
+    },
+    {
+      "path": "assets/items/espresso.png",
+      "source": "assets/references/items_sheet.png",
+      "width": 80,
+      "height": 57,
+      "type": "extracted_sprite"
+    },
+    {
+      "path": "assets/items/cappuccino.png",
+      "source": "assets/references/items_sheet.png",
+      "width": 84,
+      "height": 68,
+      "type": "extracted_sprite"
+    },
+    {
+      "path": "assets/items/hot_chocolate.png",
+      "source": "assets/references/items_sheet.png",
+      "width": 82,
+      "height": 92,
+      "type": "extracted_sprite"
+    },
+    {
+      "path": "assets/items/cupcake.png",
+      "source": "assets/references/items_sheet.png",
+      "width": 66,
+      "height": 82,
+      "type": "extracted_sprite"
+    },
+    {
+      "path": "assets/items/cake_slice.png",
+      "source": "assets/references/items_sheet.png",
+      "width": 77,
+      "height": 75,
+      "type": "extracted_sprite"
+    },
+    {
+      "path": "assets/items/croissant.png",
+      "source": "assets/references/items_sheet.png",
+      "width": 88,
+      "height": 60,
+      "type": "extracted_sprite"
+    },
+    {
+      "path": "assets/items/bouquet.png",
+      "source": "assets/references/items_sheet.png",
+      "width": 99,
+      "height": 109,
+      "type": "extracted_sprite"
+    },
+    {
+      "path": "assets/items/flower_bundle.png",
+      "source": "assets/references/items_sheet.png",
+      "width": 78,
+      "height": 101,
+      "type": "extracted_sprite"
+    },
+    {
+      "path": "assets/pets/slime_classic.png",
+      "source": "assets/references/items_sheet.png",
+      "width": 94,
+      "height": 70,
+      "type": "extracted_sprite"
+    },
+    {
+      "path": "assets/pets/slime_blossom.png",
+      "source": "assets/references/items_sheet.png",
+      "width": 97,
+      "height": 85,
+      "type": "extracted_sprite"
+    },
+    {
+      "path": "assets/pets/slime_star.png",
+      "source": "assets/references/items_sheet.png",
+      "width": 96,
+      "height": 85,
+      "type": "extracted_sprite"
+    },
+    {
+      "path": "assets/work/box_crate.png",
+      "source": "assets/references/items_sheet.png",
+      "width": 112,
+      "height": 86,
+      "type": "extracted_sprite"
+    },
+    {
+      "path": "assets/work/clipboard.png",
+      "source": "assets/references/items_sheet.png",
+      "width": 88,
+      "height": 94,
+      "type": "extracted_sprite"
+    },
+    {
+      "path": "assets/work/cashier_tray.png",
+      "source": "assets/references/items_sheet.png",
+      "width": 127,
+      "height": 78,
+      "type": "extracted_sprite"
+    },
+    {
+      "path": "assets/work/backpack.png",
+      "source": "assets/references/items_sheet.png",
+      "width": 110,
+      "height": 102,
+      "type": "extracted_sprite"
+    },
+    {
+      "path": "assets/work/shopping_bag.png",
+      "source": "assets/references/items_sheet.png",
+      "width": 101,
+      "height": 100,
+      "type": "extracted_sprite"
+    },
+    {
+      "path": "assets/work/coins.png",
+      "source": "assets/references/items_sheet.png",
+      "width": 94,
+      "height": 64,
+      "type": "extracted_sprite"
+    },
+    {
+      "path": "assets/work/gift_box.png",
+      "source": "assets/references/items_sheet.png",
+      "width": 108,
+      "height": 91,
+      "type": "extracted_sprite"
+    },
+    {
+      "path": "assets/work/work_basket.png",
+      "source": "assets/references/items_sheet.png",
+      "width": 120,
+      "height": 92,
+      "type": "extracted_sprite"
+    },
+    {
+      "path": "assets/characters/turnarounds/male_front.png",
+      "source": "assets/references/characters_sheet.png",
+      "width": 120,
+      "height": 197,
+      "type": "extracted_sprite"
+    },
+    {
+      "path": "assets/characters/turnarounds/male_three_quarter.png",
+      "source": "assets/references/characters_sheet.png",
+      "width": 115,
+      "height": 191,
+      "type": "extracted_sprite"
+    },
+    {
+      "path": "assets/characters/turnarounds/male_side.png",
+      "source": "assets/references/characters_sheet.png",
+      "width": 108,
+      "height": 191,
+      "type": "extracted_sprite"
+    },
+    {
+      "path": "assets/characters/turnarounds/male_back.png",
+      "source": "assets/references/characters_sheet.png",
+      "width": 112,
+      "height": 195,
+      "type": "extracted_sprite"
+    },
+    {
+      "path": "assets/characters/turnarounds/female_front.png",
+      "source": "assets/references/characters_sheet.png",
+      "width": 150,
+      "height": 200,
+      "type": "extracted_sprite"
+    },
+    {
+      "path": "assets/characters/turnarounds/female_three_quarter.png",
+      "source": "assets/references/characters_sheet.png",
+      "width": 130,
+      "height": 200,
+      "type": "extracted_sprite"
+    },
+    {
+      "path": "assets/characters/turnarounds/female_side.png",
+      "source": "assets/references/characters_sheet.png",
+      "width": 128,
+      "height": 198,
+      "type": "extracted_sprite"
+    },
+    {
+      "path": "assets/characters/turnarounds/female_back.png",
+      "source": "assets/references/characters_sheet.png",
+      "width": 132,
+      "height": 202,
+      "type": "extracted_sprite"
+    },
+    {
+      "path": "assets/characters/expressions/happy.png",
+      "source": "assets/references/characters_sheet.png",
+      "width": 107,
+      "height": 90,
+      "type": "extracted_sprite"
+    },
+    {
+      "path": "assets/characters/expressions/neutral.png",
+      "source": "assets/references/characters_sheet.png",
+      "width": 107,
+      "height": 90,
+      "type": "extracted_sprite"
+    },
+    {
+      "path": "assets/characters/expressions/surprised.png",
+      "source": "assets/references/characters_sheet.png",
+      "width": 107,
+      "height": 90,
+      "type": "extracted_sprite"
+    },
+    {
+      "path": "assets/characters/expressions/sleepy.png",
+      "source": "assets/references/characters_sheet.png",
+      "width": 106,
+      "height": 90,
+      "type": "extracted_sprite"
+    },
+    {
+      "path": "assets/characters/expressions/sad.png",
+      "source": "assets/references/characters_sheet.png",
+      "width": 107,
+      "height": 90,
+      "type": "extracted_sprite"
+    },
+    {
+      "path": "assets/characters/expressions/excited.png",
+      "source": "assets/references/characters_sheet.png",
+      "width": 106,
+      "height": 89,
+      "type": "extracted_sprite"
+    },
+    {
+      "path": "assets/characters/expressions/angry.png",
+      "source": "assets/references/characters_sheet.png",
+      "width": 107,
+      "height": 90,
+      "type": "extracted_sprite"
+    },
+    {
+      "path": "assets/characters/expressions/shy.png",
+      "source": "assets/references/characters_sheet.png",
+      "width": 106,
+      "height": 90,
+      "type": "extracted_sprite"
+    },
+    {
+      "path": "assets/characters/appearance/hair_previews/short.png",
+      "source": "assets/references/appearance_sheet.png",
+      "width": 95,
       "height": 107,
-      "type": "extracted_sprite",
-      "review_required": true
+      "type": "extracted_sprite"
+    },
+    {
+      "path": "assets/characters/appearance/hair_previews/bob.png",
+      "source": "assets/references/appearance_sheet.png",
+      "width": 102,
+      "height": 108,
+      "type": "extracted_sprite"
+    },
+    {
+      "path": "assets/characters/appearance/hair_previews/long_straight.png",
+      "source": "assets/references/appearance_sheet.png",
+      "width": 96,
+      "height": 110,
+      "type": "extracted_sprite"
+    },
+    {
+      "path": "assets/characters/appearance/hair_previews/long_wavy.png",
+      "source": "assets/references/appearance_sheet.png",
+      "width": 117,
+      "height": 111,
+      "type": "extracted_sprite"
+    },
+    {
+      "path": "assets/characters/appearance/hair_previews/twin_buns.png",
+      "source": "assets/references/appearance_sheet.png",
+      "width": 102,
+      "height": 107,
+      "type": "extracted_sprite"
+    },
+    {
+      "path": "assets/characters/appearance/hair_previews/side_ponytail.png",
+      "source": "assets/references/appearance_sheet.png",
+      "width": 96,
+      "height": 110,
+      "type": "extracted_sprite"
+    },
+    {
+      "path": "assets/characters/appearance/hair_previews/high_ponytail.png",
+      "source": "assets/references/appearance_sheet.png",
+      "width": 106,
+      "height": 115,
+      "type": "extracted_sprite"
+    },
+    {
+      "path": "assets/characters/appearance/hair_previews/low_ponytail.png",
+      "source": "assets/references/appearance_sheet.png",
+      "width": 93,
+      "height": 106,
+      "type": "extracted_sprite"
+    },
+    {
+      "path": "assets/characters/appearance/hair_previews/braids.png",
+      "source": "assets/references/appearance_sheet.png",
+      "width": 94,
+      "height": 112,
+      "type": "extracted_sprite"
+    },
+    {
+      "path": "assets/characters/appearance/hair_previews/curly_medium.png",
+      "source": "assets/references/appearance_sheet.png",
+      "width": 117,
+      "height": 108,
+      "type": "extracted_sprite"
+    },
+    {
+      "path": "assets/characters/appearance/hair_previews/fluffy_short.png",
+      "source": "assets/references/appearance_sheet.png",
+      "width": 103,
+      "height": 107,
+      "type": "extracted_sprite"
+    },
+    {
+      "path": "assets/characters/appearance/hair_previews/layered_long.png",
+      "source": "assets/references/appearance_sheet.png",
+      "width": 102,
+      "height": 109,
+      "type": "extracted_sprite"
+    },
+    {
+      "path": "assets/characters/appearance/skin/pale.png",
+      "source": "assets/references/appearance_sheet.png",
+      "width": 71,
+      "height": 86,
+      "type": "extracted_sprite"
+    },
+    {
+      "path": "assets/characters/appearance/skin/light.png",
+      "source": "assets/references/appearance_sheet.png",
+      "width": 69,
+      "height": 85,
+      "type": "extracted_sprite"
+    },
+    {
+      "path": "assets/characters/appearance/skin/beige.png",
+      "source": "assets/references/appearance_sheet.png",
+      "width": 69,
+      "height": 85,
+      "type": "extracted_sprite"
+    },
+    {
+      "path": "assets/characters/appearance/skin/tan.png",
+      "source": "assets/references/appearance_sheet.png",
+      "width": 69,
+      "height": 86,
+      "type": "extracted_sprite"
+    },
+    {
+      "path": "assets/characters/appearance/skin/caramel.png",
+      "source": "assets/references/appearance_sheet.png",
+      "width": 69,
+      "height": 86,
+      "type": "extracted_sprite"
+    },
+    {
+      "path": "assets/characters/appearance/skin/deep.png",
+      "source": "assets/references/appearance_sheet.png",
+      "width": 69,
+      "height": 86,
+      "type": "extracted_sprite"
+    },
+    {
+      "path": "assets/characters/appearance/eyes/round.png",
+      "source": "assets/references/appearance_sheet.png",
+      "width": 71,
+      "height": 86,
+      "type": "extracted_sprite"
+    },
+    {
+      "path": "assets/characters/appearance/eyes/oval.png",
+      "source": "assets/references/appearance_sheet.png",
+      "width": 71,
+      "height": 86,
+      "type": "extracted_sprite"
+    },
+    {
+      "path": "assets/characters/appearance/eyes/upturned.png",
+      "source": "assets/references/appearance_sheet.png",
+      "width": 70,
+      "height": 86,
+      "type": "extracted_sprite"
+    },
+    {
+      "path": "assets/characters/appearance/eyes/downturned.png",
+      "source": "assets/references/appearance_sheet.png",
+      "width": 70,
+      "height": 87,
+      "type": "extracted_sprite"
+    },
+    {
+      "path": "assets/characters/appearance/eyes/smiling.png",
+      "source": "assets/references/appearance_sheet.png",
+      "width": 69,
+      "height": 88,
+      "type": "extracted_sprite"
+    },
+    {
+      "path": "assets/characters/appearance/eyes/sparkle.png",
+      "source": "assets/references/appearance_sheet.png",
+      "width": 70,
+      "height": 87,
+      "type": "extracted_sprite"
+    },
+    {
+      "path": "assets/characters/appearance/mouth/neutral.png",
+      "source": "assets/references/appearance_sheet.png",
+      "width": 71,
+      "height": 87,
+      "type": "extracted_sprite"
+    },
+    {
+      "path": "assets/characters/appearance/mouth/small_smile.png",
+      "source": "assets/references/appearance_sheet.png",
+      "width": 70,
+      "height": 86,
+      "type": "extracted_sprite"
+    },
+    {
+      "path": "assets/characters/appearance/mouth/open_smile.png",
+      "source": "assets/references/appearance_sheet.png",
+      "width": 70,
+      "height": 86,
+      "type": "extracted_sprite"
+    },
+    {
+      "path": "assets/characters/appearance/mouth/surprised.png",
+      "source": "assets/references/appearance_sheet.png",
+      "width": 69,
+      "height": 86,
+      "type": "extracted_sprite"
+    },
+    {
+      "path": "assets/characters/appearance/mouth/flat.png",
+      "source": "assets/references/appearance_sheet.png",
+      "width": 68,
+      "height": 86,
+      "type": "extracted_sprite"
+    },
+    {
+      "path": "assets/characters/appearance/mouth/wavy.png",
+      "source": "assets/references/appearance_sheet.png",
+      "width": 70,
+      "height": 87,
+      "type": "extracted_sprite"
+    },
+    {
+      "path": "assets/characters/appearance/blush/none.png",
+      "source": "assets/references/appearance_sheet.png",
+      "width": 72,
+      "height": 91,
+      "type": "extracted_sprite"
+    },
+    {
+      "path": "assets/characters/appearance/blush/light.png",
+      "source": "assets/references/appearance_sheet.png",
+      "width": 71,
+      "height": 91,
+      "type": "extracted_sprite"
+    },
+    {
+      "path": "assets/characters/appearance/blush/normal.png",
+      "source": "assets/references/appearance_sheet.png",
+      "width": 70,
+      "height": 90,
+      "type": "extracted_sprite"
+    },
+    {
+      "path": "assets/characters/appearance/blush/wide.png",
+      "source": "assets/references/appearance_sheet.png",
+      "width": 68,
+      "height": 91,
+      "type": "extracted_sprite"
+    },
+    {
+      "path": "assets/characters/appearance/blush/freckle.png",
+      "source": "assets/references/appearance_sheet.png",
+      "width": 70,
+      "height": 91,
+      "type": "extracted_sprite"
+    },
+    {
+      "path": "assets/characters/appearance/blush/heart.png",
+      "source": "assets/references/appearance_sheet.png",
+      "width": 72,
+      "height": 91,
+      "type": "extracted_sprite"
+    },
+    {
+      "path": "assets/characters/presets/casual_student.png",
+      "source": "assets/references/appearance_sheet.png",
+      "width": 94,
+      "height": 158,
+      "type": "extracted_sprite"
+    },
+    {
+      "path": "assets/characters/presets/cozy_home.png",
+      "source": "assets/references/appearance_sheet.png",
+      "width": 116,
+      "height": 168,
+      "type": "extracted_sprite"
+    },
+    {
+      "path": "assets/characters/presets/garden_helper.png",
+      "source": "assets/references/appearance_sheet.png",
+      "width": 119,
+      "height": 163,
+      "type": "extracted_sprite"
+    },
+    {
+      "path": "assets/characters/presets/rainy_day.png",
+      "source": "assets/references/appearance_sheet.png",
+      "width": 103,
+      "height": 161,
+      "type": "extracted_sprite"
+    },
+    {
+      "path": "assets/characters/presets/trendy_pink.png",
+      "source": "assets/references/appearance_sheet.png",
+      "width": 117,
+      "height": 170,
+      "type": "extracted_sprite"
+    },
+    {
+      "path": "assets/characters/presets/soft_minimal.png",
+      "source": "assets/references/appearance_sheet.png",
+      "width": 102,
+      "height": 164,
+      "type": "extracted_sprite"
+    },
+    {
+      "path": "assets/characters/presets/school_casual.png",
+      "source": "assets/references/clothing_sheet.png",
+      "width": 123,
+      "height": 197,
+      "type": "extracted_sprite"
+    },
+    {
+      "path": "assets/characters/presets/home_cozy.png",
+      "source": "assets/references/clothing_sheet.png",
+      "width": 125,
+      "height": 204,
+      "type": "extracted_sprite"
+    },
+    {
+      "path": "assets/characters/presets/cafe_worker.png",
+      "source": "assets/references/clothing_sheet.png",
+      "width": 126,
+      "height": 201,
+      "type": "extracted_sprite"
+    },
+    {
+      "path": "assets/characters/presets/flower_helper.png",
+      "source": "assets/references/clothing_sheet.png",
+      "width": 131,
+      "height": 199,
+      "type": "extracted_sprite"
+    },
+    {
+      "path": "assets/characters/presets/rainy_outfit.png",
+      "source": "assets/references/clothing_sheet.png",
+      "width": 120,
+      "height": 208,
+      "type": "extracted_sprite"
+    },
+    {
+      "path": "assets/characters/presets/beach_day.png",
+      "source": "assets/references/clothing_sheet.png",
+      "width": 144,
+      "height": 209,
+      "type": "extracted_sprite"
+    },
+    {
+      "path": "assets/characters/presets/party_outfit.png",
+      "source": "assets/references/clothing_sheet.png",
+      "width": 132,
+      "height": 213,
+      "type": "extracted_sprite"
+    },
+    {
+      "path": "assets/characters/presets/elegant_premium.png",
+      "source": "assets/references/clothing_sheet.png",
+      "width": 125,
+      "height": 203,
+      "type": "extracted_sprite"
+    },
+    {
+      "path": "assets/characters/clothing/tops/basic_tee.png",
+      "source": "assets/references/clothing_sheet.png",
+      "width": 83,
+      "height": 83,
+      "type": "extracted_sprite"
+    },
+    {
+      "path": "assets/characters/clothing/tops/cardigan.png",
+      "source": "assets/references/clothing_sheet.png",
+      "width": 93,
+      "height": 86,
+      "type": "extracted_sprite"
+    },
+    {
+      "path": "assets/characters/clothing/tops/hoodie.png",
+      "source": "assets/references/clothing_sheet.png",
+      "width": 90,
+      "height": 85,
+      "type": "extracted_sprite"
+    },
+    {
+      "path": "assets/characters/clothing/tops/blouse.png",
+      "source": "assets/references/clothing_sheet.png",
+      "width": 82,
+      "height": 84,
+      "type": "extracted_sprite"
+    },
+    {
+      "path": "assets/characters/clothing/tops/collared_shirt.png",
+      "source": "assets/references/clothing_sheet.png",
+      "width": 84,
+      "height": 84,
+      "type": "extracted_sprite"
+    },
+    {
+      "path": "assets/characters/clothing/tops/knit_sweater.png",
+      "source": "assets/references/clothing_sheet.png",
+      "width": 97,
+      "height": 86,
+      "type": "extracted_sprite"
+    },
+    {
+      "path": "assets/characters/clothing/tops/overalls_top.png",
+      "source": "assets/references/clothing_sheet.png",
+      "width": 88,
+      "height": 85,
+      "type": "extracted_sprite"
+    },
+    {
+      "path": "assets/characters/clothing/tops/striped_tee.png",
+      "source": "assets/references/clothing_sheet.png",
+      "width": 87,
+      "height": 84,
+      "type": "extracted_sprite"
+    },
+    {
+      "path": "assets/characters/clothing/tops/bow_blouse.png",
+      "source": "assets/references/clothing_sheet.png",
+      "width": 88,
+      "height": 84,
+      "type": "extracted_sprite"
+    },
+    {
+      "path": "assets/characters/clothing/tops/cute_jacket.png",
+      "source": "assets/references/clothing_sheet.png",
+      "width": 89,
+      "height": 84,
+      "type": "extracted_sprite"
+    },
+    {
+      "path": "assets/characters/clothing/bottoms/shorts.png",
+      "source": "assets/references/clothing_sheet.png",
+      "width": 93,
+      "height": 70,
+      "type": "extracted_sprite"
+    },
+    {
+      "path": "assets/characters/clothing/bottoms/simple_skirt.png",
+      "source": "assets/references/clothing_sheet.png",
+      "width": 95,
+      "height": 71,
+      "type": "extracted_sprite"
+    },
+    {
+      "path": "assets/characters/clothing/bottoms/pleated_skirt.png",
+      "source": "assets/references/clothing_sheet.png",
+      "width": 98,
+      "height": 70,
+      "type": "extracted_sprite"
+    },
+    {
+      "path": "assets/characters/clothing/bottoms/jeans.png",
+      "source": "assets/references/clothing_sheet.png",
+      "width": 76,
+      "height": 77,
+      "type": "extracted_sprite"
+    },
+    {
+      "path": "assets/characters/clothing/bottoms/wide_pants.png",
+      "source": "assets/references/clothing_sheet.png",
+      "width": 88,
+      "height": 87,
+      "type": "extracted_sprite"
+    },
+    {
+      "path": "assets/characters/clothing/bottoms/pajama_pants.png",
+      "source": "assets/references/clothing_sheet.png",
+      "width": 92,
+      "height": 83,
+      "type": "extracted_sprite"
+    },
+    {
+      "path": "assets/characters/clothing/bottoms/overalls_bottom.png",
+      "source": "assets/references/clothing_sheet.png",
+      "width": 87,
+      "height": 84,
+      "type": "extracted_sprite"
+    },
+    {
+      "path": "assets/characters/clothing/bottoms/rain_pants.png",
+      "source": "assets/references/clothing_sheet.png",
+      "width": 85,
+      "height": 84,
+      "type": "extracted_sprite"
+    },
+    {
+      "path": "assets/characters/clothing/shoes/sneakers.png",
+      "source": "assets/references/clothing_sheet.png",
+      "width": 91,
+      "height": 51,
+      "type": "extracted_sprite"
+    },
+    {
+      "path": "assets/characters/clothing/shoes/flats.png",
+      "source": "assets/references/clothing_sheet.png",
+      "width": 87,
+      "height": 50,
+      "type": "extracted_sprite"
+    },
+    {
+      "path": "assets/characters/clothing/shoes/boots.png",
+      "source": "assets/references/clothing_sheet.png",
+      "width": 82,
+      "height": 65,
+      "type": "extracted_sprite"
+    },
+    {
+      "path": "assets/characters/clothing/shoes/rain_boots.png",
+      "source": "assets/references/clothing_sheet.png",
+      "width": 84,
+      "height": 60,
+      "type": "extracted_sprite"
+    },
+    {
+      "path": "assets/characters/clothing/shoes/sandals.png",
+      "source": "assets/references/clothing_sheet.png",
+      "width": 91,
+      "height": 50,
+      "type": "extracted_sprite"
+    },
+    {
+      "path": "assets/characters/clothing/shoes/house_slippers.png",
+      "source": "assets/references/clothing_sheet.png",
+      "width": 90,
+      "height": 50,
+      "type": "extracted_sprite"
+    },
+    {
+      "path": "assets/characters/clothing/shoes/loafers.png",
+      "source": "assets/references/clothing_sheet.png",
+      "width": 90,
+      "height": 49,
+      "type": "extracted_sprite"
+    },
+    {
+      "path": "assets/characters/clothing/shoes/platform_shoes.png",
+      "source": "assets/references/clothing_sheet.png",
+      "width": 95,
+      "height": 51,
+      "type": "extracted_sprite"
+    },
+    {
+      "path": "assets/characters/accessories/head/big_bow.png",
+      "source": "assets/references/accessories_sheet.png",
+      "width": 111,
+      "height": 84,
+      "type": "extracted_sprite"
+    },
+    {
+      "path": "assets/characters/accessories/head/mini_bow.png",
+      "source": "assets/references/accessories_sheet.png",
+      "width": 78,
+      "height": 50,
+      "type": "extracted_sprite"
+    },
+    {
+      "path": "assets/characters/accessories/head/beret.png",
+      "source": "assets/references/accessories_sheet.png",
+      "width": 117,
+      "height": 76,
+      "type": "extracted_sprite"
+    },
+    {
+      "path": "assets/characters/accessories/head/straw_hat.png",
+      "source": "assets/references/accessories_sheet.png",
+      "width": 134,
+      "height": 75,
+      "type": "extracted_sprite"
+    },
+    {
+      "path": "assets/characters/accessories/head/rain_hood.png",
+      "source": "assets/references/accessories_sheet.png",
+      "width": 115,
+      "height": 102,
+      "type": "extracted_sprite"
+    },
+    {
+      "path": "assets/characters/accessories/head/flower_crown.png",
+      "source": "assets/references/accessories_sheet.png",
+      "width": 140,
+      "height": 64,
+      "type": "extracted_sprite"
+    },
+    {
+      "path": "assets/characters/accessories/head/headband.png",
+      "source": "assets/references/accessories_sheet.png",
+      "width": 110,
+      "height": 63,
+      "type": "extracted_sprite"
+    },
+    {
+      "path": "assets/characters/accessories/head/cat_ear_headset.png",
+      "source": "assets/references/accessories_sheet.png",
+      "width": 116,
+      "height": 84,
+      "type": "extracted_sprite"
+    },
+    {
+      "path": "assets/characters/accessories/head/hair_clip.png",
+      "source": "assets/references/accessories_sheet.png",
+      "width": 98,
+      "height": 54,
+      "type": "extracted_sprite"
+    },
+    {
+      "path": "assets/characters/accessories/head/beanie.png",
+      "source": "assets/references/accessories_sheet.png",
+      "width": 113,
+      "height": 92,
+      "type": "extracted_sprite"
+    },
+    {
+      "path": "assets/characters/accessories/face/glasses_round.png",
+      "source": "assets/references/accessories_sheet.png",
+      "width": 126,
+      "height": 51,
+      "type": "extracted_sprite"
+    },
+    {
+      "path": "assets/characters/accessories/face/glasses_square.png",
+      "source": "assets/references/accessories_sheet.png",
+      "width": 126,
+      "height": 40,
+      "type": "extracted_sprite"
+    },
+    {
+      "path": "assets/characters/accessories/face/glasses_oversized.png",
+      "source": "assets/references/accessories_sheet.png",
+      "width": 140,
+      "height": 56,
+      "type": "extracted_sprite"
+    },
+    {
+      "path": "assets/characters/accessories/face/blush_sticker.png",
+      "source": "assets/references/accessories_sheet.png",
+      "width": 90,
+      "height": 20,
+      "type": "extracted_sprite"
+    },
+    {
+      "path": "assets/characters/accessories/face/star_cheeks.png",
+      "source": "assets/references/accessories_sheet.png",
+      "width": 90,
+      "height": 39,
+      "type": "extracted_sprite"
+    },
+    {
+      "path": "assets/characters/accessories/face/freckles.png",
+      "source": "assets/references/accessories_sheet.png",
+      "width": 99,
+      "height": 28,
+      "type": "extracted_sprite"
+    },
+    {
+      "path": "assets/characters/accessories/face/heart_bandage.png",
+      "source": "assets/references/accessories_sheet.png",
+      "width": 131,
+      "height": 53,
+      "type": "extracted_sprite"
+    },
+    {
+      "path": "assets/characters/accessories/face/face_mask.png",
+      "source": "assets/references/accessories_sheet.png",
+      "width": 143,
+      "height": 65,
+      "type": "extracted_sprite"
+    },
+    {
+      "path": "assets/characters/accessories/bags/backpack.png",
+      "source": "assets/references/accessories_sheet.png",
+      "width": 87,
+      "height": 87,
+      "type": "extracted_sprite"
+    },
+    {
+      "path": "assets/characters/accessories/bags/mini_backpack.png",
+      "source": "assets/references/accessories_sheet.png",
+      "width": 71,
+      "height": 78,
+      "type": "extracted_sprite"
+    },
+    {
+      "path": "assets/characters/accessories/bags/tote.png",
+      "source": "assets/references/accessories_sheet.png",
+      "width": 69,
+      "height": 94,
+      "type": "extracted_sprite"
+    },
+    {
+      "path": "assets/characters/accessories/bags/heart_crossbody.png",
+      "source": "assets/references/accessories_sheet.png",
+      "width": 81,
+      "height": 89,
+      "type": "extracted_sprite"
+    },
+    {
+      "path": "assets/characters/accessories/bags/picnic_basket.png",
+      "source": "assets/references/accessories_sheet.png",
+      "width": 86,
+      "height": 83,
+      "type": "extracted_sprite"
+    },
+    {
+      "path": "assets/characters/accessories/bags/market_basket.png",
+      "source": "assets/references/accessories_sheet.png",
+      "width": 84,
+      "height": 87,
+      "type": "extracted_sprite"
+    },
+    {
+      "path": "assets/characters/accessories/bags/satchel.png",
+      "source": "assets/references/accessories_sheet.png",
+      "width": 80,
+      "height": 70,
+      "type": "extracted_sprite"
+    },
+    {
+      "path": "assets/characters/accessories/bags/work_apron.png",
+      "source": "assets/references/accessories_sheet.png",
+      "width": 64,
+      "height": 99,
+      "type": "extracted_sprite"
+    },
+    {
+      "path": "assets/characters/accessories/extras/bracelet.png",
+      "source": "assets/references/accessories_sheet.png",
+      "width": 74,
+      "height": 68,
+      "type": "extracted_sprite"
+    },
+    {
+      "path": "assets/characters/accessories/extras/necklace.png",
+      "source": "assets/references/accessories_sheet.png",
+      "width": 67,
+      "height": 75,
+      "type": "extracted_sprite"
+    },
+    {
+      "path": "assets/characters/accessories/extras/charm_pin.png",
+      "source": "assets/references/accessories_sheet.png",
+      "width": 70,
+      "height": 72,
+      "type": "extracted_sprite"
+    },
+    {
+      "path": "assets/characters/accessories/extras/brooch.png",
+      "source": "assets/references/accessories_sheet.png",
+      "width": 63,
+      "height": 85,
+      "type": "extracted_sprite"
+    },
+    {
+      "path": "assets/characters/accessories/extras/ribbon_tie.png",
+      "source": "assets/references/accessories_sheet.png",
+      "width": 72,
+      "height": 78,
+      "type": "extracted_sprite"
+    },
+    {
+      "path": "assets/characters/accessories/extras/flower_pin.png",
+      "source": "assets/references/accessories_sheet.png",
+      "width": 68,
+      "height": 62,
+      "type": "extracted_sprite"
+    },
+    {
+      "path": "assets/characters/accessories/extras/socks.png",
+      "source": "assets/references/accessories_sheet.png",
+      "width": 90,
+      "height": 72,
+      "type": "extracted_sprite"
+    },
+    {
+      "path": "assets/characters/accessories/extras/gloves.png",
+      "source": "assets/references/accessories_sheet.png",
+      "width": 77,
+      "height": 75,
+      "type": "extracted_sprite"
+    },
+    {
+      "path": "assets/work/work_badge.png",
+      "source": "assets/references/accessories_sheet.png",
+      "width": 73,
+      "height": 87,
+      "type": "extracted_sprite"
+    },
+    {
+      "path": "assets/work/keyring.png",
+      "source": "assets/references/accessories_sheet.png",
+      "width": 88,
+      "height": 81,
+      "type": "extracted_sprite"
+    },
+    {
+      "path": "assets/work/shopping_bag_cart.png",
+      "source": "assets/references/accessories_sheet.png",
+      "width": 87,
+      "height": 87,
+      "type": "extracted_sprite"
+    },
+    {
+      "path": "assets/work/gift_box_bow.png",
+      "source": "assets/references/accessories_sheet.png",
+      "width": 88,
+      "height": 82,
+      "type": "extracted_sprite"
+    },
+    {
+      "path": "assets/work/phone.png",
+      "source": "assets/references/accessories_sheet.png",
+      "width": 64,
+      "height": 87,
+      "type": "extracted_sprite"
+    },
+    {
+      "path": "assets/work/trade_pouch.png",
+      "source": "assets/references/accessories_sheet.png",
+      "width": 104,
+      "height": 82,
+      "type": "extracted_sprite"
+    },
+    {
+      "path": "assets/ui/map.png",
+      "source": "assets/references/ui_sheet.png",
+      "width": 45,
+      "height": 44,
+      "type": "extracted_sprite"
+    },
+    {
+      "path": "assets/ui/decorate.png",
+      "source": "assets/references/ui_sheet.png",
+      "width": 54,
+      "height": 39,
+      "type": "extracted_sprite"
+    },
+    {
+      "path": "assets/ui/backpack.png",
+      "source": "assets/references/ui_sheet.png",
+      "width": 48,
+      "height": 51,
+      "type": "extracted_sprite"
+    },
+    {
+      "path": "assets/ui/interact.png",
+      "source": "assets/references/ui_sheet.png",
+      "width": 41,
+      "height": 35,
+      "type": "extracted_sprite"
+    },
+    {
+      "path": "assets/ui/stop.png",
+      "source": "assets/references/ui_sheet.png",
+      "width": 31,
+      "height": 30,
+      "type": "extracted_sprite"
+    },
+    {
+      "path": "assets/ui/multiplayer.png",
+      "source": "assets/references/ui_sheet.png",
+      "width": 46,
+      "height": 34,
+      "type": "extracted_sprite"
+    },
+    {
+      "path": "assets/ui/rp.png",
+      "source": "assets/references/ui_sheet.png",
+      "width": 58,
+      "height": 40,
+      "type": "extracted_sprite"
+    },
+    {
+      "path": "assets/ui/needs/life.png",
+      "source": "assets/references/ui_sheet.png",
+      "width": 45,
+      "height": 38,
+      "type": "extracted_sprite"
+    },
+    {
+      "path": "assets/ui/needs/hunger.png",
+      "source": "assets/references/ui_sheet.png",
+      "width": 36,
+      "height": 42,
+      "type": "extracted_sprite"
+    },
+    {
+      "path": "assets/ui/needs/energy.png",
+      "source": "assets/references/ui_sheet.png",
+      "width": 33,
+      "height": 41,
+      "type": "extracted_sprite"
+    },
+    {
+      "path": "assets/ui/needs/fun.png",
+      "source": "assets/references/ui_sheet.png",
+      "width": 42,
+      "height": 40,
+      "type": "extracted_sprite"
+    },
+    {
+      "path": "assets/ui/needs/hygiene.png",
+      "source": "assets/references/ui_sheet.png",
+      "width": 30,
+      "height": 39,
+      "type": "extracted_sprite"
+    },
+    {
+      "path": "assets/ui/needs/thirst.png",
+      "source": "assets/references/ui_sheet.png",
+      "width": 35,
+      "height": 41,
+      "type": "extracted_sprite"
+    },
+    {
+      "path": "assets/ui/needs/bathroom.png",
+      "source": "assets/references/ui_sheet.png",
+      "width": 35,
+      "height": 44,
+      "type": "extracted_sprite"
+    },
+    {
+      "path": "assets/ui/needs/social.png",
+      "source": "assets/references/ui_sheet.png",
+      "width": 50,
+      "height": 37,
+      "type": "extracted_sprite"
+    },
+    {
+      "path": "assets/ui/map_pins/home.png",
+      "source": "assets/references/ui_sheet.png",
+      "width": 48,
+      "height": 60,
+      "type": "extracted_sprite"
+    },
+    {
+      "path": "assets/ui/map_pins/shop.png",
+      "source": "assets/references/ui_sheet.png",
+      "width": 47,
+      "height": 60,
+      "type": "extracted_sprite"
+    },
+    {
+      "path": "assets/ui/map_pins/restaurant.png",
+      "source": "assets/references/ui_sheet.png",
+      "width": 48,
+      "height": 60,
+      "type": "extracted_sprite"
+    },
+    {
+      "path": "assets/ui/map_pins/minigame.png",
+      "source": "assets/references/ui_sheet.png",
+      "width": 47,
+      "height": 60,
+      "type": "extracted_sprite"
+    },
+    {
+      "path": "assets/ui/map_pins/social.png",
+      "source": "assets/references/ui_sheet.png",
+      "width": 47,
+      "height": 60,
+      "type": "extracted_sprite"
+    },
+    {
+      "path": "assets/ui/map_pins/event.png",
+      "source": "assets/references/ui_sheet.png",
+      "width": 48,
+      "height": 60,
+      "type": "extracted_sprite"
     },
     {
       "path": "assets/references/rooms/bedroom.png",
@@ -235,334 +1828,6 @@
       "width": 324,
       "height": 216,
       "type": "reference_crop",
-      "review_required": true
-    },
-    {
-      "path": "assets/world/buildings/farm.png",
-      "source": "assets/references/world_sheet.png",
-      "width": 186,
-      "height": 146,
-      "type": "extracted_sprite",
-      "review_required": true
-    },
-    {
-      "path": "assets/world/buildings/country.png",
-      "source": "assets/references/world_sheet.png",
-      "width": 216,
-      "height": 133,
-      "type": "extracted_sprite",
-      "review_required": true
-    },
-    {
-      "path": "assets/world/buildings/apartment.png",
-      "source": "assets/references/world_sheet.png",
-      "width": 200,
-      "height": 149,
-      "type": "extracted_sprite",
-      "review_required": true
-    },
-    {
-      "path": "assets/world/buildings/party.png",
-      "source": "assets/references/world_sheet.png",
-      "width": 195,
-      "height": 133,
-      "type": "extracted_sprite",
-      "review_required": true
-    },
-    {
-      "path": "assets/world/buildings/cafeWork.png",
-      "source": "assets/references/world_sheet.png",
-      "width": 171,
-      "height": 150,
-      "type": "extracted_sprite",
-      "review_required": true
-    },
-    {
-      "path": "assets/world/buildings/flowerWork.png",
-      "source": "assets/references/world_sheet.png",
-      "width": 163,
-      "height": 151,
-      "type": "extracted_sprite",
-      "review_required": true
-    },
-    {
-      "path": "assets/world/buildings/produce.png",
-      "source": "assets/references/world_sheet.png",
-      "width": 160,
-      "height": 146,
-      "type": "extracted_sprite",
-      "review_required": true
-    },
-    {
-      "path": "assets/world/buildings/furnitureShop.png",
-      "source": "assets/references/world_sheet.png",
-      "width": 160,
-      "height": 152,
-      "type": "extracted_sprite",
-      "review_required": true
-    },
-    {
-      "path": "assets/world/buildings/clothesShop.png",
-      "source": "assets/references/world_sheet.png",
-      "width": 177,
-      "height": 150,
-      "type": "extracted_sprite",
-      "review_required": true
-    },
-    {
-      "path": "assets/world/buildings/petShop.png",
-      "source": "assets/references/world_sheet.png",
-      "width": 172,
-      "height": 151,
-      "type": "extracted_sprite",
-      "review_required": true
-    },
-    {
-      "path": "assets/world/buildings/marketWork.png",
-      "source": "assets/references/world_sheet.png",
-      "width": 178,
-      "height": 144,
-      "type": "extracted_sprite",
-      "review_required": true
-    },
-    {
-      "path": "assets/world/props/tree_round.png",
-      "source": "assets/references/world_sheet.png",
-      "width": 86,
-      "height": 93,
-      "type": "extracted_sprite",
-      "review_required": true
-    },
-    {
-      "path": "assets/world/props/tree_pink.png",
-      "source": "assets/references/world_sheet.png",
-      "width": 93,
-      "height": 95,
-      "type": "extracted_sprite",
-      "review_required": true
-    },
-    {
-      "path": "assets/world/props/tree_tall.png",
-      "source": "assets/references/world_sheet.png",
-      "width": 63,
-      "height": 96,
-      "type": "extracted_sprite",
-      "review_required": true
-    },
-    {
-      "path": "assets/world/props/palm.png",
-      "source": "assets/references/world_sheet.png",
-      "width": 81,
-      "height": 94,
-      "type": "extracted_sprite",
-      "review_required": true
-    },
-    {
-      "path": "assets/world/props/apple_tree.png",
-      "source": "assets/references/world_sheet.png",
-      "width": 86,
-      "height": 96,
-      "type": "extracted_sprite",
-      "review_required": true
-    },
-    {
-      "path": "assets/world/props/bush_small.png",
-      "source": "assets/references/world_sheet.png",
-      "width": 64,
-      "height": 40,
-      "type": "extracted_sprite",
-      "review_required": true
-    },
-    {
-      "path": "assets/world/props/bush_flower.png",
-      "source": "assets/references/world_sheet.png",
-      "width": 61,
-      "height": 46,
-      "type": "extracted_sprite",
-      "review_required": true
-    },
-    {
-      "path": "assets/world/props/bush_tall.png",
-      "source": "assets/references/world_sheet.png",
-      "width": 57,
-      "height": 51,
-      "type": "extracted_sprite",
-      "review_required": true
-    },
-    {
-      "path": "assets/world/props/flower_patch.png",
-      "source": "assets/references/world_sheet.png",
-      "width": 75,
-      "height": 41,
-      "type": "extracted_sprite",
-      "review_required": true
-    },
-    {
-      "path": "assets/world/props/hedge.png",
-      "source": "assets/references/world_sheet.png",
-      "width": 62,
-      "height": 37,
-      "type": "extracted_sprite",
-      "review_required": true
-    },
-    {
-      "path": "assets/world/props/rock.png",
-      "source": "assets/references/world_sheet.png",
-      "width": 55,
-      "height": 35,
-      "type": "extracted_sprite",
-      "review_required": true
-    },
-    {
-      "path": "assets/world/props/street_lamp.png",
-      "source": "assets/references/world_sheet.png",
-      "width": 47,
-      "height": 92,
-      "type": "extracted_sprite",
-      "review_required": true
-    },
-    {
-      "path": "assets/world/props/banner.png",
-      "source": "assets/references/world_sheet.png",
-      "width": 55,
-      "height": 83,
-      "type": "extracted_sprite",
-      "review_required": true
-    },
-    {
-      "path": "assets/world/props/signpost.png",
-      "source": "assets/references/world_sheet.png",
-      "width": 64,
-      "height": 79,
-      "type": "extracted_sprite",
-      "review_required": true
-    },
-    {
-      "path": "assets/world/props/notice_board.png",
-      "source": "assets/references/world_sheet.png",
-      "width": 75,
-      "height": 84,
-      "type": "extracted_sprite",
-      "review_required": true
-    },
-    {
-      "path": "assets/world/props/trash_bin.png",
-      "source": "assets/references/world_sheet.png",
-      "width": 45,
-      "height": 57,
-      "type": "extracted_sprite",
-      "review_required": true
-    },
-    {
-      "path": "assets/world/props/mailbox.png",
-      "source": "assets/references/world_sheet.png",
-      "width": 46,
-      "height": 60,
-      "type": "extracted_sprite",
-      "review_required": true
-    },
-    {
-      "path": "assets/world/props/bench.png",
-      "source": "assets/references/world_sheet.png",
-      "width": 74,
-      "height": 52,
-      "type": "extracted_sprite",
-      "review_required": true
-    },
-    {
-      "path": "assets/world/props/planter_box.png",
-      "source": "assets/references/world_sheet.png",
-      "width": 65,
-      "height": 55,
-      "type": "extracted_sprite",
-      "review_required": true
-    },
-    {
-      "path": "assets/world/props/planter_pot.png",
-      "source": "assets/references/world_sheet.png",
-      "width": 51,
-      "height": 55,
-      "type": "extracted_sprite",
-      "review_required": true
-    },
-    {
-      "path": "assets/world/props/fence.png",
-      "source": "assets/references/world_sheet.png",
-      "width": 56,
-      "height": 46,
-      "type": "extracted_sprite",
-      "review_required": true
-    },
-    {
-      "path": "assets/world/props/hedge_fence.png",
-      "source": "assets/references/world_sheet.png",
-      "width": 61,
-      "height": 47,
-      "type": "extracted_sprite",
-      "review_required": true
-    },
-    {
-      "path": "assets/world/props/bicycle.png",
-      "source": "assets/references/world_sheet.png",
-      "width": 80,
-      "height": 55,
-      "type": "extracted_sprite",
-      "review_required": true
-    },
-    {
-      "path": "assets/world/props/cloud_small.png",
-      "source": "assets/references/world_sheet.png",
-      "width": 80,
-      "height": 44,
-      "type": "extracted_sprite",
-      "review_required": true
-    },
-    {
-      "path": "assets/world/props/cloud_large.png",
-      "source": "assets/references/world_sheet.png",
-      "width": 105,
-      "height": 52,
-      "type": "extracted_sprite",
-      "review_required": true
-    },
-    {
-      "path": "assets/world/props/sun.png",
-      "source": "assets/references/world_sheet.png",
-      "width": 59,
-      "height": 58,
-      "type": "extracted_sprite",
-      "review_required": true
-    },
-    {
-      "path": "assets/world/props/shrub.png",
-      "source": "assets/references/world_sheet.png",
-      "width": 95,
-      "height": 53,
-      "type": "extracted_sprite",
-      "review_required": true
-    },
-    {
-      "path": "assets/world/props/flowers.png",
-      "source": "assets/references/world_sheet.png",
-      "width": 91,
-      "height": 54,
-      "type": "extracted_sprite",
-      "review_required": true
-    },
-    {
-      "path": "assets/world/props/grass.png",
-      "source": "assets/references/world_sheet.png",
-      "width": 67,
-      "height": 44,
-      "type": "extracted_sprite",
-      "review_required": true
-    },
-    {
-      "path": "assets/world/props/sign_board.png",
-      "source": "assets/references/world_sheet.png",
-      "width": 74,
-      "height": 66,
-      "type": "extracted_sprite",
       "review_required": true
     },
     {
@@ -604,1458 +1869,7 @@
       "height": 275,
       "type": "reference_crop",
       "review_required": true
-    },
-    {
-      "path": "assets/items/coffee_beans.png",
-      "source": "assets/references/items_sheet.png",
-      "width": 113,
-      "height": 90,
-      "type": "extracted_sprite",
-      "review_required": true
-    },
-    {
-      "path": "assets/items/milk.png",
-      "source": "assets/references/items_sheet.png",
-      "width": 89,
-      "height": 98,
-      "type": "extracted_sprite",
-      "review_required": true
-    },
-    {
-      "path": "assets/items/chocolate.png",
-      "source": "assets/references/items_sheet.png",
-      "width": 102,
-      "height": 90,
-      "type": "extracted_sprite",
-      "review_required": true
-    },
-    {
-      "path": "assets/items/flour.png",
-      "source": "assets/references/items_sheet.png",
-      "width": 109,
-      "height": 99,
-      "type": "extracted_sprite",
-      "review_required": true
-    },
-    {
-      "path": "assets/items/egg.png",
-      "source": "assets/references/items_sheet.png",
-      "width": 114,
-      "height": 93,
-      "type": "extracted_sprite",
-      "review_required": true
-    },
-    {
-      "path": "assets/items/butter.png",
-      "source": "assets/references/items_sheet.png",
-      "width": 117,
-      "height": 82,
-      "type": "extracted_sprite",
-      "review_required": true
-    },
-    {
-      "path": "assets/items/bread.png",
-      "source": "assets/references/items_sheet.png",
-      "width": 118,
-      "height": 97,
-      "type": "extracted_sprite",
-      "review_required": true
-    },
-    {
-      "path": "assets/items/rice.png",
-      "source": "assets/references/items_sheet.png",
-      "width": 103,
-      "height": 89,
-      "type": "extracted_sprite",
-      "review_required": true
-    },
-    {
-      "path": "assets/items/beans.png",
-      "source": "assets/references/items_sheet.png",
-      "width": 113,
-      "height": 99,
-      "type": "extracted_sprite",
-      "review_required": true
-    },
-    {
-      "path": "assets/items/fish.png",
-      "source": "assets/references/items_sheet.png",
-      "width": 141,
-      "height": 82,
-      "type": "extracted_sprite",
-      "review_required": true
-    },
-    {
-      "path": "assets/items/beef.png",
-      "source": "assets/references/items_sheet.png",
-      "width": 121,
-      "height": 83,
-      "type": "extracted_sprite",
-      "review_required": true
-    },
-    {
-      "path": "assets/items/chicken.png",
-      "source": "assets/references/items_sheet.png",
-      "width": 127,
-      "height": 88,
-      "type": "extracted_sprite",
-      "review_required": true
-    },
-    {
-      "path": "assets/items/carrot.png",
-      "source": "assets/references/items_sheet.png",
-      "width": 104,
-      "height": 93,
-      "type": "extracted_sprite",
-      "review_required": true
-    },
-    {
-      "path": "assets/items/tomato.png",
-      "source": "assets/references/items_sheet.png",
-      "width": 103,
-      "height": 87,
-      "type": "extracted_sprite",
-      "review_required": true
-    },
-    {
-      "path": "assets/items/lettuce.png",
-      "source": "assets/references/items_sheet.png",
-      "width": 126,
-      "height": 94,
-      "type": "extracted_sprite",
-      "review_required": true
-    },
-    {
-      "path": "assets/items/cheese.png",
-      "source": "assets/references/items_sheet.png",
-      "width": 107,
-      "height": 88,
-      "type": "extracted_sprite",
-      "review_required": true
-    },
-    {
-      "path": "assets/items/espresso.png",
-      "source": "assets/references/items_sheet.png",
-      "width": 91,
-      "height": 66,
-      "type": "extracted_sprite",
-      "review_required": true
-    },
-    {
-      "path": "assets/items/cappuccino.png",
-      "source": "assets/references/items_sheet.png",
-      "width": 92,
-      "height": 76,
-      "type": "extracted_sprite",
-      "review_required": true
-    },
-    {
-      "path": "assets/items/hot_chocolate.png",
-      "source": "assets/references/items_sheet.png",
-      "width": 90,
-      "height": 100,
-      "type": "extracted_sprite",
-      "review_required": true
-    },
-    {
-      "path": "assets/items/cupcake.png",
-      "source": "assets/references/items_sheet.png",
-      "width": 74,
-      "height": 91,
-      "type": "extracted_sprite",
-      "review_required": true
-    },
-    {
-      "path": "assets/items/cake_slice.png",
-      "source": "assets/references/items_sheet.png",
-      "width": 85,
-      "height": 83,
-      "type": "extracted_sprite",
-      "review_required": true
-    },
-    {
-      "path": "assets/items/croissant.png",
-      "source": "assets/references/items_sheet.png",
-      "width": 96,
-      "height": 68,
-      "type": "extracted_sprite",
-      "review_required": true
-    },
-    {
-      "path": "assets/items/bouquet.png",
-      "source": "assets/references/items_sheet.png",
-      "width": 110,
-      "height": 117,
-      "type": "extracted_sprite",
-      "review_required": true
-    },
-    {
-      "path": "assets/items/flower_bundle.png",
-      "source": "assets/references/items_sheet.png",
-      "width": 86,
-      "height": 109,
-      "type": "extracted_sprite",
-      "review_required": true
-    },
-    {
-      "path": "assets/pets/slime_classic.png",
-      "source": "assets/references/items_sheet.png",
-      "width": 102,
-      "height": 78,
-      "type": "extracted_sprite",
-      "review_required": true
-    },
-    {
-      "path": "assets/pets/slime_blossom.png",
-      "source": "assets/references/items_sheet.png",
-      "width": 105,
-      "height": 93,
-      "type": "extracted_sprite",
-      "review_required": true
-    },
-    {
-      "path": "assets/work/box_crate.png",
-      "source": "assets/references/items_sheet.png",
-      "width": 121,
-      "height": 94,
-      "type": "extracted_sprite",
-      "review_required": true
-    },
-    {
-      "path": "assets/work/clipboard.png",
-      "source": "assets/references/items_sheet.png",
-      "width": 96,
-      "height": 102,
-      "type": "extracted_sprite",
-      "review_required": true
-    },
-    {
-      "path": "assets/work/cashier_tray.png",
-      "source": "assets/references/items_sheet.png",
-      "width": 135,
-      "height": 86,
-      "type": "extracted_sprite",
-      "review_required": true
-    },
-    {
-      "path": "assets/work/shopping_bag.png",
-      "source": "assets/references/items_sheet.png",
-      "width": 109,
-      "height": 109,
-      "type": "extracted_sprite",
-      "review_required": true
-    },
-    {
-      "path": "assets/work/coins.png",
-      "source": "assets/references/items_sheet.png",
-      "width": 104,
-      "height": 73,
-      "type": "extracted_sprite",
-      "review_required": true
-    },
-    {
-      "path": "assets/work/gift_box.png",
-      "source": "assets/references/items_sheet.png",
-      "width": 116,
-      "height": 99,
-      "type": "extracted_sprite",
-      "review_required": true
-    },
-    {
-      "path": "assets/work/work_basket.png",
-      "source": "assets/references/items_sheet.png",
-      "width": 128,
-      "height": 100,
-      "type": "extracted_sprite",
-      "review_required": true
-    },
-    {
-      "path": "assets/characters/turnarounds/male_front.png",
-      "source": "assets/references/characters_sheet.png",
-      "width": 129,
-      "height": 208,
-      "type": "extracted_sprite",
-      "review_required": true
-    },
-    {
-      "path": "assets/characters/turnarounds/male_three_quarter.png",
-      "source": "assets/references/characters_sheet.png",
-      "width": 125,
-      "height": 203,
-      "type": "extracted_sprite",
-      "review_required": true
-    },
-    {
-      "path": "assets/characters/turnarounds/male_side.png",
-      "source": "assets/references/characters_sheet.png",
-      "width": 118,
-      "height": 203,
-      "type": "extracted_sprite",
-      "review_required": true
-    },
-    {
-      "path": "assets/characters/turnarounds/male_back.png",
-      "source": "assets/references/characters_sheet.png",
-      "width": 120,
-      "height": 204,
-      "type": "extracted_sprite",
-      "review_required": true
-    },
-    {
-      "path": "assets/characters/turnarounds/female_front.png",
-      "source": "assets/references/characters_sheet.png",
-      "width": 159,
-      "height": 217,
-      "type": "extracted_sprite",
-      "review_required": true
-    },
-    {
-      "path": "assets/characters/turnarounds/female_three_quarter.png",
-      "source": "assets/references/characters_sheet.png",
-      "width": 138,
-      "height": 214,
-      "type": "extracted_sprite",
-      "review_required": true
-    },
-    {
-      "path": "assets/characters/turnarounds/female_side.png",
-      "source": "assets/references/characters_sheet.png",
-      "width": 135,
-      "height": 212,
-      "type": "extracted_sprite",
-      "review_required": true
-    },
-    {
-      "path": "assets/characters/turnarounds/female_back.png",
-      "source": "assets/references/characters_sheet.png",
-      "width": 140,
-      "height": 212,
-      "type": "extracted_sprite",
-      "review_required": true
-    },
-    {
-      "path": "assets/characters/expressions/sleepy.png",
-      "source": "assets/references/characters_sheet.png",
-      "width": 117,
-      "height": 98,
-      "type": "extracted_sprite",
-      "review_required": true
-    },
-    {
-      "path": "assets/characters/expressions/sad.png",
-      "source": "assets/references/characters_sheet.png",
-      "width": 115,
-      "height": 98,
-      "type": "extracted_sprite",
-      "review_required": true
-    },
-    {
-      "path": "assets/characters/expressions/excited.png",
-      "source": "assets/references/characters_sheet.png",
-      "width": 114,
-      "height": 98,
-      "type": "extracted_sprite",
-      "review_required": true
-    },
-    {
-      "path": "assets/characters/expressions/angry.png",
-      "source": "assets/references/characters_sheet.png",
-      "width": 115,
-      "height": 99,
-      "type": "extracted_sprite",
-      "review_required": true
-    },
-    {
-      "path": "assets/characters/expressions/shy.png",
-      "source": "assets/references/characters_sheet.png",
-      "width": 123,
-      "height": 100,
-      "type": "extracted_sprite",
-      "review_required": true
-    },
-    {
-      "path": "assets/characters/appearance/hair_previews/short.png",
-      "source": "assets/references/appearance_sheet.png",
-      "width": 105,
-      "height": 119,
-      "type": "extracted_sprite",
-      "review_required": true
-    },
-    {
-      "path": "assets/characters/appearance/hair_previews/bob.png",
-      "source": "assets/references/appearance_sheet.png",
-      "width": 110,
-      "height": 116,
-      "type": "extracted_sprite",
-      "review_required": true
-    },
-    {
-      "path": "assets/characters/appearance/hair_previews/long_straight.png",
-      "source": "assets/references/appearance_sheet.png",
-      "width": 104,
-      "height": 119,
-      "type": "extracted_sprite",
-      "review_required": true
-    },
-    {
-      "path": "assets/characters/appearance/hair_previews/long_wavy.png",
-      "source": "assets/references/appearance_sheet.png",
-      "width": 125,
-      "height": 120,
-      "type": "extracted_sprite",
-      "review_required": true
-    },
-    {
-      "path": "assets/characters/appearance/hair_previews/twin_buns.png",
-      "source": "assets/references/appearance_sheet.png",
-      "width": 107,
-      "height": 116,
-      "type": "extracted_sprite",
-      "review_required": true
-    },
-    {
-      "path": "assets/characters/appearance/hair_previews/side_ponytail.png",
-      "source": "assets/references/appearance_sheet.png",
-      "width": 104,
-      "height": 118,
-      "type": "extracted_sprite",
-      "review_required": true
-    },
-    {
-      "path": "assets/characters/appearance/hair_previews/high_ponytail.png",
-      "source": "assets/references/appearance_sheet.png",
-      "width": 117,
-      "height": 128,
-      "type": "extracted_sprite",
-      "review_required": true
-    },
-    {
-      "path": "assets/characters/appearance/hair_previews/low_ponytail.png",
-      "source": "assets/references/appearance_sheet.png",
-      "width": 101,
-      "height": 117,
-      "type": "extracted_sprite",
-      "review_required": true
-    },
-    {
-      "path": "assets/characters/appearance/hair_previews/braids.png",
-      "source": "assets/references/appearance_sheet.png",
-      "width": 108,
-      "height": 121,
-      "type": "extracted_sprite",
-      "review_required": true
-    },
-    {
-      "path": "assets/characters/appearance/hair_previews/curly_medium.png",
-      "source": "assets/references/appearance_sheet.png",
-      "width": 119,
-      "height": 122,
-      "type": "extracted_sprite",
-      "review_required": true
-    },
-    {
-      "path": "assets/characters/appearance/hair_previews/fluffy_short.png",
-      "source": "assets/references/appearance_sheet.png",
-      "width": 111,
-      "height": 120,
-      "type": "extracted_sprite",
-      "review_required": true
-    },
-    {
-      "path": "assets/characters/appearance/hair_previews/layered_long.png",
-      "source": "assets/references/appearance_sheet.png",
-      "width": 110,
-      "height": 123,
-      "type": "extracted_sprite",
-      "review_required": true
-    },
-    {
-      "path": "assets/characters/appearance/skin/pale.png",
-      "source": "assets/references/appearance_sheet.png",
-      "width": 68,
-      "height": 92,
-      "type": "reference_crop",
-      "review_required": true
-    },
-    {
-      "path": "assets/characters/appearance/skin/beige.png",
-      "source": "assets/references/appearance_sheet.png",
-      "width": 68,
-      "height": 92,
-      "type": "reference_crop",
-      "review_required": true
-    },
-    {
-      "path": "assets/characters/appearance/skin/tan.png",
-      "source": "assets/references/appearance_sheet.png",
-      "width": 68,
-      "height": 92,
-      "type": "reference_crop",
-      "review_required": true
-    },
-    {
-      "path": "assets/characters/appearance/skin/caramel.png",
-      "source": "assets/references/appearance_sheet.png",
-      "width": 68,
-      "height": 92,
-      "type": "reference_crop",
-      "review_required": true
-    },
-    {
-      "path": "assets/characters/appearance/skin/deep.png",
-      "source": "assets/references/appearance_sheet.png",
-      "width": 68,
-      "height": 92,
-      "type": "reference_crop",
-      "review_required": true
-    },
-    {
-      "path": "assets/characters/appearance/eyes/round.png",
-      "source": "assets/references/appearance_sheet.png",
-      "width": 68,
-      "height": 89,
-      "type": "reference_crop",
-      "review_required": true
-    },
-    {
-      "path": "assets/characters/appearance/eyes/oval.png",
-      "source": "assets/references/appearance_sheet.png",
-      "width": 68,
-      "height": 89,
-      "type": "reference_crop",
-      "review_required": true
-    },
-    {
-      "path": "assets/characters/appearance/eyes/upturned.png",
-      "source": "assets/references/appearance_sheet.png",
-      "width": 68,
-      "height": 89,
-      "type": "reference_crop",
-      "review_required": true
-    },
-    {
-      "path": "assets/characters/appearance/eyes/downturned.png",
-      "source": "assets/references/appearance_sheet.png",
-      "width": 68,
-      "height": 89,
-      "type": "reference_crop",
-      "review_required": true
-    },
-    {
-      "path": "assets/characters/appearance/eyes/smiling.png",
-      "source": "assets/references/appearance_sheet.png",
-      "width": 68,
-      "height": 89,
-      "type": "reference_crop",
-      "review_required": true
-    },
-    {
-      "path": "assets/characters/appearance/eyes/sparkle.png",
-      "source": "assets/references/appearance_sheet.png",
-      "width": 68,
-      "height": 89,
-      "type": "reference_crop",
-      "review_required": true
-    },
-    {
-      "path": "assets/characters/appearance/mouth/neutral.png",
-      "source": "assets/references/appearance_sheet.png",
-      "width": 68,
-      "height": 92,
-      "type": "reference_crop",
-      "review_required": true
-    },
-    {
-      "path": "assets/characters/appearance/mouth/small_smile.png",
-      "source": "assets/references/appearance_sheet.png",
-      "width": 68,
-      "height": 92,
-      "type": "reference_crop",
-      "review_required": true
-    },
-    {
-      "path": "assets/characters/appearance/mouth/open_smile.png",
-      "source": "assets/references/appearance_sheet.png",
-      "width": 68,
-      "height": 92,
-      "type": "reference_crop",
-      "review_required": true
-    },
-    {
-      "path": "assets/characters/appearance/mouth/surprised.png",
-      "source": "assets/references/appearance_sheet.png",
-      "width": 68,
-      "height": 92,
-      "type": "reference_crop",
-      "review_required": true
-    },
-    {
-      "path": "assets/characters/appearance/mouth/flat.png",
-      "source": "assets/references/appearance_sheet.png",
-      "width": 68,
-      "height": 92,
-      "type": "reference_crop",
-      "review_required": true
-    },
-    {
-      "path": "assets/characters/appearance/mouth/wavy.png",
-      "source": "assets/references/appearance_sheet.png",
-      "width": 68,
-      "height": 92,
-      "type": "reference_crop",
-      "review_required": true
-    },
-    {
-      "path": "assets/characters/appearance/blush/none.png",
-      "source": "assets/references/appearance_sheet.png",
-      "width": 68,
-      "height": 91,
-      "type": "reference_crop",
-      "review_required": true
-    },
-    {
-      "path": "assets/characters/appearance/blush/light.png",
-      "source": "assets/references/appearance_sheet.png",
-      "width": 68,
-      "height": 91,
-      "type": "reference_crop",
-      "review_required": true
-    },
-    {
-      "path": "assets/characters/appearance/blush/normal.png",
-      "source": "assets/references/appearance_sheet.png",
-      "width": 68,
-      "height": 91,
-      "type": "reference_crop",
-      "review_required": true
-    },
-    {
-      "path": "assets/characters/appearance/blush/wide.png",
-      "source": "assets/references/appearance_sheet.png",
-      "width": 68,
-      "height": 91,
-      "type": "reference_crop",
-      "review_required": true
-    },
-    {
-      "path": "assets/characters/appearance/blush/freckle.png",
-      "source": "assets/references/appearance_sheet.png",
-      "width": 68,
-      "height": 91,
-      "type": "reference_crop",
-      "review_required": true
-    },
-    {
-      "path": "assets/characters/appearance/blush/heart.png",
-      "source": "assets/references/appearance_sheet.png",
-      "width": 68,
-      "height": 91,
-      "type": "reference_crop",
-      "review_required": true
-    },
-    {
-      "path": "assets/characters/presets/casual_student.png",
-      "source": "assets/references/appearance_sheet.png",
-      "width": 106,
-      "height": 172,
-      "type": "extracted_sprite",
-      "review_required": true
-    },
-    {
-      "path": "assets/characters/presets/cozy_home.png",
-      "source": "assets/references/appearance_sheet.png",
-      "width": 131,
-      "height": 177,
-      "type": "extracted_sprite",
-      "review_required": true
-    },
-    {
-      "path": "assets/characters/presets/garden_helper.png",
-      "source": "assets/references/appearance_sheet.png",
-      "width": 133,
-      "height": 172,
-      "type": "extracted_sprite",
-      "review_required": true
-    },
-    {
-      "path": "assets/characters/presets/rainy_day.png",
-      "source": "assets/references/appearance_sheet.png",
-      "width": 111,
-      "height": 174,
-      "type": "extracted_sprite",
-      "review_required": true
-    },
-    {
-      "path": "assets/characters/presets/trendy_pink.png",
-      "source": "assets/references/appearance_sheet.png",
-      "width": 132,
-      "height": 176,
-      "type": "extracted_sprite",
-      "review_required": true
-    },
-    {
-      "path": "assets/characters/presets/soft_minimal.png",
-      "source": "assets/references/appearance_sheet.png",
-      "width": 105,
-      "height": 174,
-      "type": "extracted_sprite",
-      "review_required": true
-    },
-    {
-      "path": "assets/characters/clothing/tops/basic_tee.png",
-      "source": "assets/references/clothing_sheet.png",
-      "width": 96,
-      "height": 95,
-      "type": "extracted_sprite",
-      "review_required": true
-    },
-    {
-      "path": "assets/characters/clothing/tops/cardigan.png",
-      "source": "assets/references/clothing_sheet.png",
-      "width": 102,
-      "height": 95,
-      "type": "extracted_sprite",
-      "review_required": true
-    },
-    {
-      "path": "assets/characters/clothing/tops/hoodie.png",
-      "source": "assets/references/clothing_sheet.png",
-      "width": 98,
-      "height": 94,
-      "type": "extracted_sprite",
-      "review_required": true
-    },
-    {
-      "path": "assets/characters/clothing/tops/blouse.png",
-      "source": "assets/references/clothing_sheet.png",
-      "width": 91,
-      "height": 93,
-      "type": "extracted_sprite",
-      "review_required": true
-    },
-    {
-      "path": "assets/characters/clothing/tops/collared_shirt.png",
-      "source": "assets/references/clothing_sheet.png",
-      "width": 92,
-      "height": 96,
-      "type": "extracted_sprite",
-      "review_required": true
-    },
-    {
-      "path": "assets/characters/clothing/tops/knit_sweater.png",
-      "source": "assets/references/clothing_sheet.png",
-      "width": 105,
-      "height": 95,
-      "type": "extracted_sprite",
-      "review_required": true
-    },
-    {
-      "path": "assets/characters/clothing/tops/overalls_top.png",
-      "source": "assets/references/clothing_sheet.png",
-      "width": 96,
-      "height": 94,
-      "type": "extracted_sprite",
-      "review_required": true
-    },
-    {
-      "path": "assets/characters/clothing/tops/striped_tee.png",
-      "source": "assets/references/clothing_sheet.png",
-      "width": 95,
-      "height": 93,
-      "type": "extracted_sprite",
-      "review_required": true
-    },
-    {
-      "path": "assets/characters/clothing/tops/bow_blouse.png",
-      "source": "assets/references/clothing_sheet.png",
-      "width": 96,
-      "height": 92,
-      "type": "extracted_sprite",
-      "review_required": true
-    },
-    {
-      "path": "assets/characters/clothing/tops/cute_jacket.png",
-      "source": "assets/references/clothing_sheet.png",
-      "width": 97,
-      "height": 92,
-      "type": "extracted_sprite",
-      "review_required": true
-    },
-    {
-      "path": "assets/characters/clothing/bottoms/shorts.png",
-      "source": "assets/references/clothing_sheet.png",
-      "width": 104,
-      "height": 88,
-      "type": "extracted_sprite",
-      "review_required": true
-    },
-    {
-      "path": "assets/characters/clothing/bottoms/simple_skirt.png",
-      "source": "assets/references/clothing_sheet.png",
-      "width": 101,
-      "height": 82,
-      "type": "extracted_sprite",
-      "review_required": true
-    },
-    {
-      "path": "assets/characters/clothing/bottoms/pleated_skirt.png",
-      "source": "assets/references/clothing_sheet.png",
-      "width": 106,
-      "height": 85,
-      "type": "extracted_sprite",
-      "review_required": true
-    },
-    {
-      "path": "assets/characters/clothing/bottoms/jeans.png",
-      "source": "assets/references/clothing_sheet.png",
-      "width": 87,
-      "height": 91,
-      "type": "extracted_sprite",
-      "review_required": true
-    },
-    {
-      "path": "assets/characters/clothing/bottoms/wide_pants.png",
-      "source": "assets/references/clothing_sheet.png",
-      "width": 96,
-      "height": 101,
-      "type": "extracted_sprite",
-      "review_required": true
-    },
-    {
-      "path": "assets/characters/clothing/bottoms/pajama_pants.png",
-      "source": "assets/references/clothing_sheet.png",
-      "width": 100,
-      "height": 103,
-      "type": "extracted_sprite",
-      "review_required": true
-    },
-    {
-      "path": "assets/characters/clothing/bottoms/overalls_bottom.png",
-      "source": "assets/references/clothing_sheet.png",
-      "width": 95,
-      "height": 102,
-      "type": "extracted_sprite",
-      "review_required": true
-    },
-    {
-      "path": "assets/characters/clothing/bottoms/rain_pants.png",
-      "source": "assets/references/clothing_sheet.png",
-      "width": 93,
-      "height": 104,
-      "type": "extracted_sprite",
-      "review_required": true
-    },
-    {
-      "path": "assets/characters/clothing/shoes/sneakers.png",
-      "source": "assets/references/clothing_sheet.png",
-      "width": 100,
-      "height": 60,
-      "type": "extracted_sprite",
-      "review_required": true
-    },
-    {
-      "path": "assets/characters/clothing/shoes/flats.png",
-      "source": "assets/references/clothing_sheet.png",
-      "width": 95,
-      "height": 62,
-      "type": "extracted_sprite",
-      "review_required": true
-    },
-    {
-      "path": "assets/characters/clothing/shoes/boots.png",
-      "source": "assets/references/clothing_sheet.png",
-      "width": 87,
-      "height": 75,
-      "type": "extracted_sprite",
-      "review_required": true
-    },
-    {
-      "path": "assets/characters/clothing/shoes/rain_boots.png",
-      "source": "assets/references/clothing_sheet.png",
-      "width": 88,
-      "height": 70,
-      "type": "extracted_sprite",
-      "review_required": true
-    },
-    {
-      "path": "assets/characters/clothing/shoes/sandals.png",
-      "source": "assets/references/clothing_sheet.png",
-      "width": 99,
-      "height": 59,
-      "type": "extracted_sprite",
-      "review_required": true
-    },
-    {
-      "path": "assets/characters/clothing/shoes/house_slippers.png",
-      "source": "assets/references/clothing_sheet.png",
-      "width": 98,
-      "height": 58,
-      "type": "extracted_sprite",
-      "review_required": true
-    },
-    {
-      "path": "assets/characters/clothing/shoes/loafers.png",
-      "source": "assets/references/clothing_sheet.png",
-      "width": 90,
-      "height": 60,
-      "type": "extracted_sprite",
-      "review_required": true
-    },
-    {
-      "path": "assets/characters/clothing/shoes/platform_shoes.png",
-      "source": "assets/references/clothing_sheet.png",
-      "width": 101,
-      "height": 62,
-      "type": "extracted_sprite",
-      "review_required": true
-    },
-    {
-      "path": "assets/characters/presets/school_casual.png",
-      "source": "assets/references/clothing_sheet.png",
-      "width": 131,
-      "height": 212,
-      "type": "extracted_sprite",
-      "review_required": true
-    },
-    {
-      "path": "assets/characters/presets/home_cozy.png",
-      "source": "assets/references/clothing_sheet.png",
-      "width": 133,
-      "height": 213,
-      "type": "extracted_sprite",
-      "review_required": true
-    },
-    {
-      "path": "assets/characters/presets/cafe_worker.png",
-      "source": "assets/references/clothing_sheet.png",
-      "width": 131,
-      "height": 210,
-      "type": "extracted_sprite",
-      "review_required": true
-    },
-    {
-      "path": "assets/characters/presets/flower_helper.png",
-      "source": "assets/references/clothing_sheet.png",
-      "width": 136,
-      "height": 208,
-      "type": "extracted_sprite",
-      "review_required": true
-    },
-    {
-      "path": "assets/characters/presets/rainy_outfit.png",
-      "source": "assets/references/clothing_sheet.png",
-      "width": 125,
-      "height": 218,
-      "type": "extracted_sprite",
-      "review_required": true
-    },
-    {
-      "path": "assets/characters/presets/beach_day.png",
-      "source": "assets/references/clothing_sheet.png",
-      "width": 154,
-      "height": 218,
-      "type": "extracted_sprite",
-      "review_required": true
-    },
-    {
-      "path": "assets/characters/presets/party_outfit.png",
-      "source": "assets/references/clothing_sheet.png",
-      "width": 144,
-      "height": 221,
-      "type": "extracted_sprite",
-      "review_required": true
-    },
-    {
-      "path": "assets/characters/presets/elegant_premium.png",
-      "source": "assets/references/clothing_sheet.png",
-      "width": 142,
-      "height": 221,
-      "type": "extracted_sprite",
-      "review_required": true
-    },
-    {
-      "path": "assets/characters/accessories/head/big_bow.png",
-      "source": "assets/references/accessories_sheet.png",
-      "width": 121,
-      "height": 92,
-      "type": "extracted_sprite",
-      "review_required": true
-    },
-    {
-      "path": "assets/characters/accessories/head/mini_bow.png",
-      "source": "assets/references/accessories_sheet.png",
-      "width": 86,
-      "height": 58,
-      "type": "extracted_sprite",
-      "review_required": true
-    },
-    {
-      "path": "assets/characters/accessories/head/beret.png",
-      "source": "assets/references/accessories_sheet.png",
-      "width": 125,
-      "height": 84,
-      "type": "extracted_sprite",
-      "review_required": true
-    },
-    {
-      "path": "assets/characters/accessories/head/straw_hat.png",
-      "source": "assets/references/accessories_sheet.png",
-      "width": 143,
-      "height": 83,
-      "type": "extracted_sprite",
-      "review_required": true
-    },
-    {
-      "path": "assets/characters/accessories/head/rain_hood.png",
-      "source": "assets/references/accessories_sheet.png",
-      "width": 127,
-      "height": 115,
-      "type": "extracted_sprite",
-      "review_required": true
-    },
-    {
-      "path": "assets/characters/accessories/head/flower_crown.png",
-      "source": "assets/references/accessories_sheet.png",
-      "width": 148,
-      "height": 72,
-      "type": "extracted_sprite",
-      "review_required": true
-    },
-    {
-      "path": "assets/characters/accessories/head/headband.png",
-      "source": "assets/references/accessories_sheet.png",
-      "width": 118,
-      "height": 71,
-      "type": "extracted_sprite",
-      "review_required": true
-    },
-    {
-      "path": "assets/characters/accessories/head/cat_ear_headset.png",
-      "source": "assets/references/accessories_sheet.png",
-      "width": 124,
-      "height": 92,
-      "type": "extracted_sprite",
-      "review_required": true
-    },
-    {
-      "path": "assets/characters/accessories/head/hair_clip.png",
-      "source": "assets/references/accessories_sheet.png",
-      "width": 106,
-      "height": 66,
-      "type": "extracted_sprite",
-      "review_required": true
-    },
-    {
-      "path": "assets/characters/accessories/head/beanie.png",
-      "source": "assets/references/accessories_sheet.png",
-      "width": 121,
-      "height": 100,
-      "type": "extracted_sprite",
-      "review_required": true
-    },
-    {
-      "path": "assets/characters/accessories/face/glasses_round.png",
-      "source": "assets/references/accessories_sheet.png",
-      "width": 134,
-      "height": 59,
-      "type": "extracted_sprite",
-      "review_required": true
-    },
-    {
-      "path": "assets/characters/accessories/face/glasses_square.png",
-      "source": "assets/references/accessories_sheet.png",
-      "width": 132,
-      "height": 48,
-      "type": "extracted_sprite",
-      "review_required": true
-    },
-    {
-      "path": "assets/characters/accessories/face/glasses_oversized.png",
-      "source": "assets/references/accessories_sheet.png",
-      "width": 148,
-      "height": 64,
-      "type": "extracted_sprite",
-      "review_required": true
-    },
-    {
-      "path": "assets/characters/accessories/face/blush_sticker.png",
-      "source": "assets/references/accessories_sheet.png",
-      "width": 133,
-      "height": 55,
-      "type": "extracted_sprite",
-      "review_required": true
-    },
-    {
-      "path": "assets/characters/accessories/face/star_cheeks.png",
-      "source": "assets/references/accessories_sheet.png",
-      "width": 94,
-      "height": 56,
-      "type": "extracted_sprite",
-      "review_required": true
-    },
-    {
-      "path": "assets/characters/accessories/face/freckles.png",
-      "source": "assets/references/accessories_sheet.png",
-      "width": 107,
-      "height": 36,
-      "type": "extracted_sprite",
-      "review_required": true
-    },
-    {
-      "path": "assets/characters/accessories/face/heart_bandage.png",
-      "source": "assets/references/accessories_sheet.png",
-      "width": 139,
-      "height": 61,
-      "type": "extracted_sprite",
-      "review_required": true
-    },
-    {
-      "path": "assets/characters/accessories/face/face_mask.png",
-      "source": "assets/references/accessories_sheet.png",
-      "width": 151,
-      "height": 71,
-      "type": "extracted_sprite",
-      "review_required": true
-    },
-    {
-      "path": "assets/characters/accessories/bags/backpack.png",
-      "source": "assets/references/accessories_sheet.png",
-      "width": 95,
-      "height": 96,
-      "type": "extracted_sprite",
-      "review_required": true
-    },
-    {
-      "path": "assets/characters/accessories/bags/mini_backpack.png",
-      "source": "assets/references/accessories_sheet.png",
-      "width": 79,
-      "height": 87,
-      "type": "extracted_sprite",
-      "review_required": true
-    },
-    {
-      "path": "assets/characters/accessories/bags/tote.png",
-      "source": "assets/references/accessories_sheet.png",
-      "width": 77,
-      "height": 102,
-      "type": "extracted_sprite",
-      "review_required": true
-    },
-    {
-      "path": "assets/characters/accessories/bags/heart_crossbody.png",
-      "source": "assets/references/accessories_sheet.png",
-      "width": 89,
-      "height": 97,
-      "type": "extracted_sprite",
-      "review_required": true
-    },
-    {
-      "path": "assets/characters/accessories/bags/picnic_basket.png",
-      "source": "assets/references/accessories_sheet.png",
-      "width": 94,
-      "height": 91,
-      "type": "extracted_sprite",
-      "review_required": true
-    },
-    {
-      "path": "assets/characters/accessories/bags/market_basket.png",
-      "source": "assets/references/accessories_sheet.png",
-      "width": 90,
-      "height": 95,
-      "type": "extracted_sprite",
-      "review_required": true
-    },
-    {
-      "path": "assets/characters/accessories/bags/satchel.png",
-      "source": "assets/references/accessories_sheet.png",
-      "width": 88,
-      "height": 78,
-      "type": "extracted_sprite",
-      "review_required": true
-    },
-    {
-      "path": "assets/characters/accessories/bags/work_apron.png",
-      "source": "assets/references/accessories_sheet.png",
-      "width": 72,
-      "height": 107,
-      "type": "extracted_sprite",
-      "review_required": true
-    },
-    {
-      "path": "assets/characters/accessories/extras/bracelet.png",
-      "source": "assets/references/accessories_sheet.png",
-      "width": 82,
-      "height": 76,
-      "type": "extracted_sprite",
-      "review_required": true
-    },
-    {
-      "path": "assets/characters/accessories/extras/necklace.png",
-      "source": "assets/references/accessories_sheet.png",
-      "width": 75,
-      "height": 83,
-      "type": "extracted_sprite",
-      "review_required": true
-    },
-    {
-      "path": "assets/characters/accessories/extras/charm_pin.png",
-      "source": "assets/references/accessories_sheet.png",
-      "width": 78,
-      "height": 80,
-      "type": "extracted_sprite",
-      "review_required": true
-    },
-    {
-      "path": "assets/characters/accessories/extras/brooch.png",
-      "source": "assets/references/accessories_sheet.png",
-      "width": 71,
-      "height": 93,
-      "type": "extracted_sprite",
-      "review_required": true
-    },
-    {
-      "path": "assets/characters/accessories/extras/ribbon_tie.png",
-      "source": "assets/references/accessories_sheet.png",
-      "width": 80,
-      "height": 86,
-      "type": "extracted_sprite",
-      "review_required": true
-    },
-    {
-      "path": "assets/characters/accessories/extras/flower_pin.png",
-      "source": "assets/references/accessories_sheet.png",
-      "width": 76,
-      "height": 70,
-      "type": "extracted_sprite",
-      "review_required": true
-    },
-    {
-      "path": "assets/characters/accessories/extras/socks.png",
-      "source": "assets/references/accessories_sheet.png",
-      "width": 98,
-      "height": 80,
-      "type": "extracted_sprite",
-      "review_required": true
-    },
-    {
-      "path": "assets/characters/accessories/extras/gloves.png",
-      "source": "assets/references/accessories_sheet.png",
-      "width": 85,
-      "height": 83,
-      "type": "extracted_sprite",
-      "review_required": true
-    },
-    {
-      "path": "assets/work/work_badge.png",
-      "source": "assets/references/accessories_sheet.png",
-      "width": 85,
-      "height": 98,
-      "type": "extracted_sprite",
-      "review_required": true
-    },
-    {
-      "path": "assets/work/keyring.png",
-      "source": "assets/references/accessories_sheet.png",
-      "width": 84,
-      "height": 89,
-      "type": "extracted_sprite",
-      "review_required": true
-    },
-    {
-      "path": "assets/work/shopping_bag_cart.png",
-      "source": "assets/references/accessories_sheet.png",
-      "width": 95,
-      "height": 95,
-      "type": "extracted_sprite",
-      "review_required": true
-    },
-    {
-      "path": "assets/work/gift_box_bow.png",
-      "source": "assets/references/accessories_sheet.png",
-      "width": 96,
-      "height": 90,
-      "type": "extracted_sprite",
-      "review_required": true
-    },
-    {
-      "path": "assets/work/phone.png",
-      "source": "assets/references/accessories_sheet.png",
-      "width": 72,
-      "height": 95,
-      "type": "extracted_sprite",
-      "review_required": true
-    },
-    {
-      "path": "assets/work/trade_pouch.png",
-      "source": "assets/references/accessories_sheet.png",
-      "width": 103,
-      "height": 90,
-      "type": "extracted_sprite",
-      "review_required": true
-    },
-    {
-      "path": "assets/ui/map.png",
-      "source": "assets/references/ui_sheet.png",
-      "width": 53,
-      "height": 52,
-      "type": "extracted_sprite",
-      "review_required": true
-    },
-    {
-      "path": "assets/ui/decorate.png",
-      "source": "assets/references/ui_sheet.png",
-      "width": 61,
-      "height": 47,
-      "type": "extracted_sprite",
-      "review_required": true
-    },
-    {
-      "path": "assets/ui/backpack.png",
-      "source": "assets/references/ui_sheet.png",
-      "width": 56,
-      "height": 57,
-      "type": "extracted_sprite",
-      "review_required": true
-    },
-    {
-      "path": "assets/ui/interact.png",
-      "source": "assets/references/ui_sheet.png",
-      "width": 49,
-      "height": 43,
-      "type": "extracted_sprite",
-      "review_required": true
-    },
-    {
-      "path": "assets/ui/stop.png",
-      "source": "assets/references/ui_sheet.png",
-      "width": 39,
-      "height": 38,
-      "type": "extracted_sprite",
-      "review_required": true
-    },
-    {
-      "path": "assets/ui/multiplayer.png",
-      "source": "assets/references/ui_sheet.png",
-      "width": 54,
-      "height": 42,
-      "type": "extracted_sprite",
-      "review_required": true
-    },
-    {
-      "path": "assets/ui/rp.png",
-      "source": "assets/references/ui_sheet.png",
-      "width": 56,
-      "height": 47,
-      "type": "extracted_sprite",
-      "review_required": true
-    },
-    {
-      "path": "assets/ui/needs/life.png",
-      "source": "assets/references/ui_sheet.png",
-      "width": 53,
-      "height": 51,
-      "type": "extracted_sprite",
-      "review_required": true
-    },
-    {
-      "path": "assets/ui/needs/hunger.png",
-      "source": "assets/references/ui_sheet.png",
-      "width": 45,
-      "height": 50,
-      "type": "extracted_sprite",
-      "review_required": true
-    },
-    {
-      "path": "assets/ui/needs/energy.png",
-      "source": "assets/references/ui_sheet.png",
-      "width": 41,
-      "height": 49,
-      "type": "extracted_sprite",
-      "review_required": true
-    },
-    {
-      "path": "assets/ui/needs/fun.png",
-      "source": "assets/references/ui_sheet.png",
-      "width": 50,
-      "height": 48,
-      "type": "extracted_sprite",
-      "review_required": true
-    },
-    {
-      "path": "assets/ui/needs/hygiene.png",
-      "source": "assets/references/ui_sheet.png",
-      "width": 38,
-      "height": 47,
-      "type": "extracted_sprite",
-      "review_required": true
-    },
-    {
-      "path": "assets/ui/needs/thirst.png",
-      "source": "assets/references/ui_sheet.png",
-      "width": 43,
-      "height": 49,
-      "type": "extracted_sprite",
-      "review_required": true
-    },
-    {
-      "path": "assets/ui/map_pins/home.png",
-      "source": "assets/references/ui_sheet.png",
-      "width": 56,
-      "height": 69,
-      "type": "extracted_sprite",
-      "review_required": true
-    },
-    {
-      "path": "assets/ui/map_pins/shop.png",
-      "source": "assets/references/ui_sheet.png",
-      "width": 55,
-      "height": 68,
-      "type": "extracted_sprite",
-      "review_required": true
-    },
-    {
-      "path": "assets/ui/map_pins/restaurant.png",
-      "source": "assets/references/ui_sheet.png",
-      "width": 56,
-      "height": 68,
-      "type": "extracted_sprite",
-      "review_required": true
-    },
-    {
-      "path": "assets/ui/map_pins/minigame.png",
-      "source": "assets/references/ui_sheet.png",
-      "width": 55,
-      "height": 69,
-      "type": "extracted_sprite",
-      "review_required": true
-    },
-    {
-      "path": "assets/ui/map_pins/social.png",
-      "source": "assets/references/ui_sheet.png",
-      "width": 55,
-      "height": 68,
-      "type": "extracted_sprite",
-      "review_required": true
-    },
-    {
-      "path": "assets/ui/map_pins/event.png",
-      "source": "assets/references/ui_sheet.png",
-      "width": 56,
-      "height": 68,
-      "type": "extracted_sprite",
-      "review_required": true
     }
   ],
-  "missing": [
-    "assets/world/buildings/home.png",
-    "assets/world/buildings/beach.png",
-    "assets/pets/slime_star.png",
-    "assets/work/backpack.png",
-    "assets/characters/expressions/happy.png",
-    "assets/characters/expressions/neutral.png",
-    "assets/characters/expressions/surprised.png",
-    "assets/characters/appearance/skin/light.png",
-    "assets/ui/needs/bathroom.png",
-    "assets/ui/needs/social.png"
-  ]
+  "missing": []
 }
